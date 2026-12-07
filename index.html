@@ -1,1452 +1,2008 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html dir="rtl" lang="ar">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>دليل المصادر الرسمية العراقية والبنك الدولي - تقارير تحليل الإحصاء الاقتصادي</title>
-  <style>
-    :root {
-      --bg: #0b1120;
-      --surface: #111827;
-      --surface-2: #1e293b;
-      --border: #334155;
-      --text: #f1f5f9;
-      --muted: #94a3b8;
-      --primary: #38bdf8;
-      --primary-bg: rgba(56, 189, 248, 0.14);
-      --green: #34d399;
-      --green-bg: rgba(52, 211, 153, 0.12);
-      --amber: #fbbf24;
-      --amber-bg: rgba(251, 191, 36, 0.12);
-      --purple: #c084fc;
-      --purple-bg: rgba(192, 132, 252, 0.14);
-      --rose: #fb7185;
-      --rose-bg: rgba(251, 113, 133, 0.12);
-      --wb: #60a5fa;
-      --wb-bg: rgba(96, 165, 250, 0.14);
-    }
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>اختبار اللغة العربية الشامل — المحاضرات 7 إلى 10 (124 سؤالاً)</title>
+<style>
+  :root {
+    /* High-contrast Dark Mode (Default) */
+    --bg: #0b1120;
+    --bg-elev: #111827;
+    --card: #161f32;
+    --card-hover: #1e293b;
+    --border: #26334d;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --primary: #3b82f6;
+    --primary-hover: #2563eb;
+    --primary-soft: rgba(59, 130, 246, 0.16);
+    --green: #10b981;
+    --green-bg: rgba(16, 185, 129, 0.14);
+    --green-border: #10b981;
+    --red: #ef4444;
+    --red-bg: rgba(239, 68, 68, 0.14);
+    --red-border: #ef4444;
+    --amber: #f59e0b;
+    --amber-bg: rgba(245, 158, 11, 0.15);
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+    --q-size: 18px;
+    --opt-size: 16px;
+  }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+  body.light-mode {
+    --bg: #f1f5f9;
+    --bg-elev: #ffffff;
+    --card: #ffffff;
+    --card-hover: #f8fafc;
+    --border: #d8e1ec;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --primary: #2563eb;
+    --primary-hover: #1d4ed8;
+    --primary-soft: rgba(37, 99, 235, 0.10);
+    --green: #059669;
+    --green-bg: #ecfdf5;
+    --green-border: #10b981;
+    --red: #dc2626;
+    --red-bg: #fef2f2;
+    --red-border: #ef4444;
+    --amber: #d97706;
+    --amber-bg: #fffbeb;
+    --shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+  }
 
-    body {
-      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-      padding: 16px;
-    }
+  * {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+  }
 
-    .container { max-width: 1180px; margin: 0 auto; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Segoe UI', Tahoma, Arial, system-ui, -apple-system, sans-serif;
+    line-height: 1.55;
+    min-height: 100vh;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
 
-    header {
-      background: linear-gradient(135deg, #0f172a, #1e293b);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 20px;
-      margin-bottom: 14px;
-    }
+  button {
+    font-family: inherit;
+    cursor: pointer;
+    border: none;
+    background: none;
+    color: inherit;
+  }
 
-    header h1 {
-      font-size: 1.26rem;
-      color: var(--primary);
-      margin-bottom: 6px;
-    }
+  .hidden {
+    display: none !important;
+  }
 
-    header p {
-      font-size: 0.87rem;
-      color: var(--muted);
-    }
+  /* ================= Start Screen ================= */
+  .screen {
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 16px;
+  }
 
-    .portals {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 14px;
-    }
+  #start-screen {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-top: 20px;
+    padding-bottom: 32px;
+  }
 
-    .portal-link {
-      text-decoration: none;
-      font-size: 0.77rem;
-      padding: 6px 11px;
-      border-radius: 999px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      color: var(--text);
-      transition: 0.2s;
-    }
+  .start-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    padding: 24px 20px;
+    box-shadow: var(--shadow);
+    text-align: center;
+  }
 
-    .portal-link:hover {
-      border-color: var(--primary);
-      color: var(--primary);
-    }
+  .top-mini-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+  }
 
-    .portal-wb {
-      border-color: rgba(96, 165, 250, 0.5);
-      background: rgba(96, 165, 250, 0.1);
-      color: #93c5fd;
-    }
+  .pill-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--primary-soft);
+    color: var(--primary);
+    font-weight: 700;
+    font-size: 13px;
+    padding: 6px 12px;
+    border-radius: 999px;
+  }
 
-    .guide-box {
-      background: rgba(56, 189, 248, 0.07);
-      border: 1px solid rgba(56, 189, 248, 0.3);
-      border-radius: 12px;
-      padding: 12px 15px;
-      margin-bottom: 16px;
-      font-size: 0.82rem;
-      color: #cbd5e1;
-    }
+  .icon-btn {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--bg-elev);
+    color: var(--text);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-weight: 700;
+    transition: background 0.15s, transform 0.1s;
+  }
 
-    .guide-box summary {
-      cursor: pointer;
-      font-weight: 700;
-      color: var(--primary);
-      outline: none;
-    }
+  .icon-btn:active {
+    transform: scale(0.94);
+  }
 
-    .guide-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 10px;
-      margin-top: 12px;
-    }
+  .start-title {
+    margin: 4px 0 6px;
+    font-size: 22px;
+    font-weight: 800;
+    line-height: 1.35;
+  }
 
-    .guide-item {
-      background: rgba(15, 23, 42, 0.75);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 10px 12px;
-    }
+  .start-sub {
+    margin: 0 0 18px;
+    font-size: 14px;
+    color: var(--text-muted);
+  }
 
-    .guide-item h3 {
-      font-size: 0.83rem;
-      color: #ffffff;
-      margin-bottom: 4px;
-    }
+  .btn-resume {
+    width: 100%;
+    margin-bottom: 14px;
+    padding: 13px 16px;
+    border-radius: 13px;
+    background: var(--green-bg);
+    border: 1.5px solid var(--green-border);
+    color: var(--green);
+    font-size: 15px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
 
-    .guide-item p {
-      font-size: 0.77rem;
-      color: var(--muted);
-    }
+  .section-label {
+    text-align: right;
+    font-size: 13px;
+    font-weight: 800;
+    color: var(--text-muted);
+    margin: 2px 2px 9px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
 
-    .cite-box {
-      margin-top: 10px;
-      background: #0f172a;
-      border: 1px dashed var(--primary);
-      border-radius: 10px;
-      padding: 10px 12px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
+  .lec-list {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 14px;
+  }
 
-    .cite-text { font-size: 0.79rem; color: #e2e8f0; }
+  .lec-btn {
+    width: 100%;
+    text-align: right;
+    padding: 13px 14px;
+    border-radius: 14px;
+    border: 1.5px solid var(--border);
+    background: var(--bg-elev);
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    transition: border-color 0.15s, background 0.15s, transform 0.1s;
+  }
 
-    .copy-btn {
-      background: var(--primary);
-      color: #0b1120;
-      border: none;
-      border-radius: 7px;
-      padding: 6px 12px;
-      font-size: 0.76rem;
-      font-weight: 700;
-      cursor: pointer;
-      transition: 0.2s;
-      white-space: nowrap;
-    }
+  .lec-btn:hover {
+    border-color: var(--primary);
+    background: var(--card-hover);
+  }
 
-    .copy-btn:hover { opacity: 0.9; }
+  .lec-btn:active {
+    transform: scale(0.985);
+  }
 
-    .controls {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 14px;
-      margin-bottom: 16px;
-      position: sticky;
-      top: 8px;
-      z-index: 10;
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
-    }
+  .lec-info {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    min-width: 0;
+  }
 
-    .search-box {
-      width: 100%;
-      padding: 11px 14px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: var(--bg);
-      color: var(--text);
-      font-size: 0.95rem;
-      outline: none;
-      margin-bottom: 10px;
-    }
+  .lec-num {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    background: var(--primary-soft);
+    color: var(--primary);
+    font-weight: 800;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
 
-    .search-box:focus { border-color: var(--primary); }
+  .lec-titles {
+    min-width: 0;
+  }
 
-    .filters {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 7px;
-      align-items: center;
-      justify-content: space-between;
-    }
+  .lec-name {
+    font-size: 15.5px;
+    font-weight: 800;
+    line-height: 1.3;
+  }
 
-    .filter-group { display: flex; flex-wrap: wrap; gap: 6px; }
+  .lec-desc {
+    font-size: 12.5px;
+    color: var(--text-muted);
+    margin-top: 2px;
+    line-height: 1.35;
+  }
 
-    .filter-btn {
-      border: 1px solid var(--border);
-      background: var(--surface-2);
-      color: var(--muted);
-      padding: 6px 10px;
-      border-radius: 8px;
-      font-size: 0.77rem;
-      cursor: pointer;
-      transition: 0.2s;
-    }
+  .lec-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+  }
 
-    .filter-btn.active,
-    .filter-btn:hover {
-      background: var(--primary-bg);
-      border-color: var(--primary);
-      color: var(--primary);
-    }
+  .lec-count {
+    font-size: 12.5px;
+    font-weight: 800;
+    color: var(--primary);
+    background: var(--primary-soft);
+    padding: 4px 9px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
 
-    .filter-btn.warn-btn.active,
-    .filter-btn.warn-btn:hover {
-      background: var(--amber-bg);
-      border-color: var(--amber);
-      color: var(--amber);
-    }
+  .lec-arrow {
+    color: var(--text-muted);
+    font-size: 15px;
+    font-weight: 800;
+  }
 
-    .filter-btn.wb-btn.active,
-    .filter-btn.wb-btn:hover {
-      background: var(--wb-bg);
-      border-color: var(--wb);
-      color: var(--wb);
-    }
+  .divider-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 14px 0 12px;
+    color: var(--text-muted);
+    font-size: 12.5px;
+    font-weight: 700;
+  }
 
-    .count-badge { font-size: 0.81rem; color: var(--muted); }
+  .divider-label::before,
+  .divider-label::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
 
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(345px, 1fr));
-      gap: 14px;
-    }
+  .btn-start-main {
+    width: 100%;
+    padding: 15px 18px;
+    border-radius: 14px;
+    background: var(--primary);
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 800;
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    box-shadow: 0 8px 20px rgba(59, 130, 246, 0.35);
+    transition: transform 0.12s ease, background 0.15s ease;
+  }
 
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 15px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      transition: transform 0.15s ease, border-color 0.2s ease;
-    }
+  .btn-start-main:hover {
+    background: var(--primary-hover);
+  }
 
-    .card:hover {
-      border-color: var(--primary);
-      transform: translateY(-2px);
-    }
+  .btn-start-main:active {
+    transform: scale(0.985);
+  }
 
-    .card-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-    }
+  .all-badge {
+    background: rgba(255, 255, 255, 0.22);
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 800;
+    padding: 4px 10px;
+    border-radius: 999px;
+  }
 
-    .num-badge {
-      background: var(--primary-bg);
-      color: var(--primary);
-      border: 1px solid rgba(56, 189, 248, 0.35);
-      font-weight: 700;
-      font-size: 0.8rem;
-      padding: 3px 10px;
-      border-radius: 999px;
-      white-space: nowrap;
-    }
+  .quick-opts-toggle {
+    margin-top: 16px;
+    font-size: 13.5px;
+    color: var(--text-muted);
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border-radius: 8px;
+  }
 
-    .students {
-      font-size: 0.82rem;
-      color: var(--amber);
-      font-weight: 600;
-      text-align: left;
-    }
+  .quick-opts-panel {
+    margin-top: 12px;
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
 
-    .title {
-      font-size: 0.96rem;
-      font-weight: 700;
-      color: #ffffff;
-      border-bottom: 1px dashed var(--border);
-      padding-bottom: 8px;
-    }
+  .opt-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    flex-wrap: wrap;
+  }
 
-    .var-box {
-      background: var(--surface-2);
-      border: 1px solid rgba(148, 163, 184, 0.18);
-      border-radius: 10px;
-      padding: 10px;
-      display: flex;
-      flex-direction: column;
-      gap: 7px;
-    }
+  .seg-group {
+    display: inline-flex;
+    flex-wrap: wrap;
+    background: var(--bg-elev);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 3px;
+    gap: 3px;
+  }
 
-    .var-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 6px;
-      flex-wrap: wrap;
-    }
+  .seg-btn {
+    padding: 6px 10px;
+    border-radius: 7px;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--text-muted);
+    transition: all 0.15s;
+  }
 
-    .var-title-wrap {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      flex-wrap: wrap;
-    }
+  .seg-btn.active {
+    background: var(--primary);
+    color: #fff;
+  }
 
-    .role-badge {
-      font-size: 0.7rem;
-      font-weight: 800;
-      padding: 2px 7px;
-      border-radius: 5px;
-      white-space: nowrap;
-    }
+  /* Toggle Switch */
+  .switch {
+    position: relative;
+    display: inline-block;
+    width: 44px;
+    height: 24px;
+    flex-shrink: 0;
+  }
+  .switch input { opacity: 0; width: 0; height: 0; }
+  .slider {
+    position: absolute;
+    inset: 0;
+    background: var(--border);
+    border-radius: 999px;
+    transition: 0.2s;
+    cursor: pointer;
+  }
+  .slider::before {
+    content: "";
+    position: absolute;
+    height: 18px;
+    width: 18px;
+    left: 3px;
+    bottom: 3px;
+    background: #fff;
+    border-radius: 50%;
+    transition: 0.2s;
+  }
+  .switch input:checked + .slider { background: var(--primary); }
+  .switch input:checked + .slider::before { transform: translateX(20px); }
 
-    .role-x {
-      background: var(--primary-bg);
-      color: var(--primary);
-      border: 1px solid rgba(56, 189, 248, 0.4);
-    }
+  /* ================= Quiz Header & Progress ================= */
+  #quiz-screen {
+    padding-top: 0;
+    padding-bottom: 92px;
+  }
 
-    .role-y {
-      background: var(--purple-bg);
-      color: var(--purple);
-      border: 1px solid rgba(192, 132, 252, 0.4);
-    }
+  .quiz-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: var(--bg);
+    padding: 10px 0 8px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 14px;
+  }
 
-    .var-name { font-size: 0.86rem; font-weight: 700; color: var(--text); }
+  .qh-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
 
-    .src-tag {
-      font-size: 0.71rem;
-      padding: 2px 8px;
-      border-radius: 6px;
-      font-weight: 600;
-    }
+  .qh-left, .qh-right {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
 
-    .tag-cosit { background: var(--green-bg); color: var(--green); }
-    .tag-cbi   { background: var(--primary-bg); color: var(--primary); }
-    .tag-mof   { background: var(--amber-bg); color: var(--amber); }
-    .tag-other { background: var(--rose-bg); color: var(--rose); }
+  .counter-pill {
+    padding: 6px 12px;
+    border-radius: 10px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    font-weight: 800;
+    font-size: 14px;
+    direction: ltr;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
 
-    .var-path { font-size: 0.77rem; color: var(--muted); }
+  .score-chips {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 800;
+    direction: ltr;
+  }
 
-    .alias-box {
-      font-size: 0.75rem;
-      padding: 6px 9px;
-      border-radius: 7px;
-      line-height: 1.5;
-    }
+  .chip-ok {
+    background: var(--green-bg);
+    color: var(--green);
+    padding: 5px 9px;
+    border-radius: 8px;
+  }
 
-    .alias-diff {
-      background: rgba(251, 191, 36, 0.11);
-      border-right: 3px solid var(--amber);
-      color: #fde68a;
-    }
+  .chip-bad {
+    background: var(--red-bg);
+    color: var(--red);
+    padding: 5px 9px;
+    border-radius: 8px;
+  }
 
-    .alias-same {
-      background: rgba(56, 189, 248, 0.08);
-      border-right: 3px solid var(--primary);
-      color: #bae6fd;
-    }
+  .chip-timer {
+    background: var(--amber-bg);
+    color: var(--amber);
+    padding: 5px 9px;
+    border-radius: 8px;
+    font-variant-numeric: tabular-nums;
+  }
 
-    .alias-box strong { color: #ffffff; }
+  .progress-track {
+    width: 100%;
+    height: 6px;
+    background: var(--border);
+    border-radius: 999px;
+    overflow: hidden;
+    margin-top: 9px;
+  }
 
-    .wb-hint {
-      font-size: 0.73rem;
-      color: #93c5fd;
-      background: rgba(96, 165, 250, 0.08);
-      border-right: 3px solid var(--wb);
-      padding: 4px 8px;
-      border-radius: 6px;
-    }
+  .progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, var(--primary), var(--green));
+    border-radius: 999px;
+    transition: width 0.25s ease;
+  }
 
-    .btn-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 6px;
-      margin-top: 2px;
-    }
+  /* ================= Question Card ================= */
+  .q-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 20px 18px;
+    box-shadow: var(--shadow);
+  }
 
-    .btn {
-      text-align: center;
-      text-decoration: none;
-      font-size: 0.72rem;
-      font-weight: 600;
-      padding: 6px 6px;
-      border-radius: 7px;
-      transition: 0.2s;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
+  .q-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+  }
 
-    .btn-direct { background: var(--primary); color: #0b1120; }
-    .btn-direct:hover { opacity: 0.9; }
+  .q-topic {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--primary);
+    background: var(--primary-soft);
+    padding: 4px 10px;
+    border-radius: 8px;
+  }
 
-    .btn-site {
-      background: rgba(52, 211, 153, 0.14);
-      color: var(--green);
-      border: 1px solid rgba(52, 211, 153, 0.35);
-    }
-    .btn-site:hover { background: rgba(52, 211, 153, 0.24); }
+  .q-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
 
-    .btn-smart {
-      background: transparent;
-      color: var(--text);
-      border: 1px solid var(--border);
-    }
-    .btn-smart:hover { border-color: var(--amber); color: var(--amber); }
+  .mini-action-btn {
+    padding: 5px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--bg-elev);
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--text-muted);
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
 
-    .btn-wb-direct {
-      background: var(--wb-bg);
-      color: #93c5fd;
-      border: 1px solid rgba(96, 165, 250, 0.45);
-    }
-    .btn-wb-direct:hover { background: rgba(96, 165, 250, 0.26); color: #ffffff; }
+  .mini-action-btn.flagged {
+    background: var(--amber-bg);
+    border-color: var(--amber);
+    color: var(--amber);
+  }
 
-    .btn-wb-search {
-      background: rgba(148, 163, 184, 0.08);
-      color: var(--muted);
-      border: 1px dashed var(--border);
-    }
-    .btn-wb-search:hover { border-color: var(--wb); color: #93c5fd; }
+  .q-text {
+    font-size: var(--q-size);
+    font-weight: 700;
+    line-height: 1.65;
+    margin: 0 0 18px;
+  }
 
-    .empty {
-      grid-column: 1 / -1;
-      text-align: center;
-      padding: 36px;
-      color: var(--muted);
-      background: var(--surface);
-      border: 1px dashed var(--border);
-      border-radius: 14px;
-    }
+  .hint-box {
+    margin: -8px 0 14px;
+    padding: 9px 12px;
+    border-radius: 10px;
+    background: var(--amber-bg);
+    border: 1px dashed var(--amber);
+    color: var(--amber);
+    font-size: 13.5px;
+    font-weight: 600;
+  }
 
-    footer {
-      text-align: center;
-      margin-top: 24px;
-      font-size: 0.78rem;
-      color: var(--muted);
-    }
+  /* Options */
+  .options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
 
-    @media (max-width: 520px) {
-      body { padding: 10px; }
-      .grid { grid-template-columns: 1fr; }
-      header h1 { font-size: 1.1rem; }
-    }
-  </style>
+  .opt-btn {
+    width: 100%;
+    text-align: right;
+    padding: 13px 14px;
+    border-radius: 13px;
+    border: 1.5px solid var(--border);
+    background: var(--bg-elev);
+    color: var(--text);
+    font-size: var(--opt-size);
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: border-color 0.15s, background 0.15s, transform 0.1s;
+    line-height: 1.45;
+  }
+
+  .opt-btn:hover:not(:disabled) {
+    border-color: var(--primary);
+    background: var(--card-hover);
+  }
+
+  .opt-btn:active:not(:disabled) {
+    transform: scale(0.99);
+  }
+
+  .opt-btn:disabled {
+    cursor: default;
+  }
+
+  .opt-letter {
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 14px;
+    flex-shrink: 0;
+  }
+
+  .opt-body {
+    flex: 1;
+  }
+
+  .opt-status {
+    font-size: 18px;
+    font-weight: 800;
+    flex-shrink: 0;
+  }
+
+  /* Selected in Exam Mode */
+  .opt-btn.selected {
+    border-color: var(--primary);
+    background: var(--primary-soft);
+  }
+  .opt-btn.selected .opt-letter {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+
+  /* Instant Mode: Correct / Wrong */
+  .opt-btn.correct {
+    border-color: var(--green-border);
+    background: var(--green-bg);
+    color: var(--text);
+  }
+  .opt-btn.correct .opt-letter {
+    background: var(--green);
+    color: #fff;
+    border-color: var(--green);
+  }
+  .opt-btn.correct .opt-status {
+    color: var(--green);
+  }
+
+  .opt-btn.wrong {
+    border-color: var(--red-border);
+    background: var(--red-bg);
+    color: var(--text);
+  }
+  .opt-btn.wrong .opt-letter {
+    background: var(--red);
+    color: #fff;
+    border-color: var(--red);
+  }
+  .opt-btn.wrong .opt-status {
+    color: var(--red);
+  }
+
+  /* Explanation Box */
+  .exp-box {
+    margin-top: 16px;
+    padding: 14px 15px;
+    border-radius: 13px;
+    border: 1px solid var(--border);
+    background: var(--bg-elev);
+    animation: fadeIn 0.2s ease;
+  }
+
+  .exp-box.is-correct {
+    border-color: var(--green-border);
+    background: var(--green-bg);
+  }
+
+  .exp-box.is-wrong {
+    border-color: var(--red-border);
+    background: var(--red-bg);
+  }
+
+  .exp-title {
+    font-weight: 800;
+    font-size: 15px;
+    margin-bottom: 5px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .exp-box.is-correct .exp-title { color: var(--green); }
+  .exp-box.is-wrong .exp-title { color: var(--red); }
+
+  .exp-text {
+    font-size: 14.5px;
+    margin: 0 0 6px;
+    color: var(--text);
+  }
+
+  .exp-ref {
+    font-size: 12.5px;
+    color: var(--text-muted);
+    font-weight: 700;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ================= Fixed Bottom Nav ================= */
+  .bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 60;
+    background: var(--bg-elev);
+    border-top: 1px solid var(--border);
+    padding: 10px 14px;
+    box-shadow: 0 -6px 20px rgba(0, 0, 0, 0.25);
+  }
+
+  .bn-inner {
+    max-width: 760px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .nav-btn {
+    padding: 12px 16px;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 700;
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--text);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-width: 96px;
+  }
+
+  .nav-btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+
+  .nav-btn.primary {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+    flex: 1;
+    max-width: 240px;
+  }
+
+  .nav-btn.finish {
+    background: var(--green);
+    color: #fff;
+    border-color: var(--green);
+    flex: 1;
+    max-width: 240px;
+  }
+
+  /* ================= Question Map Modal ================= */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 12px;
+  }
+
+  .modal-sheet {
+    width: 100%;
+    max-width: 720px;
+    max-height: 82vh;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: var(--shadow);
+  }
+
+  .modal-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+  }
+
+  .modal-title {
+    font-size: 17px;
+    font-weight: 800;
+    margin: 0;
+  }
+
+  .map-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-bottom: 12px;
+  }
+
+  .leg-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 3px;
+    display: inline-block;
+  }
+
+  .map-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(44px, 1fr));
+    gap: 7px;
+    overflow-y: auto;
+    padding: 2px 2px 8px;
+  }
+
+  .map-cell {
+    height: 40px;
+    border-radius: 9px;
+    border: 1.5px solid var(--border);
+    background: var(--bg-elev);
+    color: var(--text);
+    font-weight: 700;
+    font-size: 13.5px;
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .map-cell.current {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 2px var(--primary-soft);
+  }
+
+  .map-cell.ok {
+    background: var(--green-bg);
+    border-color: var(--green);
+    color: var(--green);
+  }
+
+  .map-cell.bad {
+    background: var(--red-bg);
+    border-color: var(--red);
+    color: var(--red);
+  }
+
+  .map-cell.answered {
+    background: var(--primary-soft);
+    border-color: var(--primary);
+    color: var(--primary);
+  }
+
+  .map-cell.flagged::after {
+    content: "★";
+    position: absolute;
+    top: -4px;
+    left: -2px;
+    font-size: 11px;
+    color: var(--amber);
+  }
+
+  .modal-foot {
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    gap: 8px;
+    justify-content: space-between;
+  }
+
+  /* ================= Results Screen ================= */
+  #result-screen {
+    padding-top: 20px;
+    padding-bottom: 40px;
+  }
+
+  .res-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 24px 18px;
+    box-shadow: var(--shadow);
+    text-align: center;
+    margin-bottom: 18px;
+  }
+
+  .score-ring {
+    width: 126px;
+    height: 126px;
+    border-radius: 50%;
+    margin: 0 auto 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: var(--bg-elev);
+    border: 5px solid var(--primary);
+  }
+
+  .score-pct {
+    font-size: 28px;
+    font-weight: 900;
+    direction: ltr;
+  }
+
+  .score-grade {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text-muted);
+  }
+
+  .res-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin: 16px 0 20px;
+  }
+
+  .stat-box {
+    background: var(--bg-elev);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 10px 6px;
+  }
+
+  .stat-val {
+    font-size: 18px;
+    font-weight: 800;
+    direction: ltr;
+  }
+
+  .stat-lbl {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 2px;
+  }
+
+  .res-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 9px;
+  }
+
+  .res-btn {
+    padding: 12px 12px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 700;
+    border: 1px solid var(--border);
+    background: var(--bg-elev);
+    color: var(--text);
+  }
+
+  .res-btn.retry-wrong {
+    background: var(--red-bg);
+    border-color: var(--red);
+    color: var(--red);
+    grid-column: span 2;
+  }
+
+  .res-btn.primary {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: #fff;
+  }
+
+  .filter-bar {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    padding-bottom: 6px;
+    margin-bottom: 12px;
+  }
+
+  .filter-chip {
+    padding: 8px 13px;
+    border-radius: 999px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text-muted);
+    white-space: nowrap;
+  }
+
+  .filter-chip.active {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: #fff;
+  }
+
+  .rev-item {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 15px;
+    margin-bottom: 10px;
+  }
+
+  .rev-q {
+    font-weight: 700;
+    font-size: 15.5px;
+    margin-bottom: 8px;
+  }
+
+  .rev-line {
+    font-size: 14px;
+    margin: 4px 0;
+  }
+
+  .rev-ok { color: var(--green); font-weight: 700; }
+  .rev-bad { color: var(--red); font-weight: 700; }
+  .rev-exp {
+    margin-top: 8px;
+    padding: 9px 11px;
+    border-radius: 9px;
+    background: var(--bg-elev);
+    font-size: 13.5px;
+    color: var(--text-muted);
+  }
+
+  @media (max-width: 520px) {
+    .res-stats { grid-template-columns: repeat(2, 1fr); }
+    .start-title { font-size: 20px; }
+    .nav-btn { padding: 11px 12px; font-size: 14px; min-width: 82px; }
+    .lec-btn { padding: 11px 12px; }
+    .lec-name { font-size: 14.5px; }
+  }
+</style>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <h1>دليل المصادر الإحصائية الرسمية العراقية + البنك الدولي — تحليل الإحصاء الاقتصادي</h1>
-      <p>الـ 37 تقريراً مرتبة حسب المستقل (X) والتابع (Y) مع مسمى المتغير الرسمي وروابط المصادر العراقية + جدول البنك الدولي المباشر للعراق.</p>
-      <div class="portals">
-        <a class="portal-link" href="https://www.cosit.gov.iq/ar/" target="_blank" rel="noopener">هيأة الإحصاء (COSIT) ↗</a>
-        <a class="portal-link" href="https://cbiraq.org/" target="_blank" rel="noopener">بيانات البنك المركزي (cbiraq) ↗</a>
-        <a class="portal-link" href="https://cbi.iq/" target="_blank" rel="noopener">نشرات البنك المركزي (cbi.iq) ↗</a>
-        <a class="portal-link" href="https://mof.gov.iq/" target="_blank" rel="noopener">وزارة المالية (MOF) ↗</a>
-        <a class="portal-link" href="https://mop.gov.iq/" target="_blank" rel="noopener">وزارة التخطيط (MOP) ↗</a>
-        <a class="portal-link" href="https://moh.gov.iq/" target="_blank" rel="noopener">وزارة الصحة (MOH) ↗</a>
-        <a class="portal-link" href="https://mowr.gov.iq/" target="_blank" rel="noopener">الموارد المائية (MOWR) ↗</a>
-        <a class="portal-link portal-wb" href="https://data.albankaldawli.org/country/iraq" target="_blank" rel="noopener">🌍 البنك الدولي (بيانات العراق) ↗</a>
+
+<!-- ==================== 1. START SCREEN ==================== -->
+<section id="start-screen" class="screen">
+  <div class="start-card">
+    <div class="top-mini-bar">
+      <span class="pill-badge">اللغة العربية • المحاضرات (7 – 10)</span>
+      <button type="button" class="icon-btn" id="btnStartTheme" title="تبديل الوضع الليلي/النهاري">☀️</button>
+    </div>
+
+    <h1 class="start-title">اختبار اللغة العربية الشامل</h1>
+    <p class="start-sub">اختر قسم المحاضرة التي تريد اختبار نفسك بها، أو ابدأ بكل الأسئلة معاً</p>
+
+    <button type="button" class="btn-resume hidden" id="btnResumeSaved">
+      <span>▶ استكمال الاختبار السابق</span>
+    </button>
+
+    <div class="section-label">
+      <span>📚 أقسام المحاضرات</span>
+      <span>4 محاضرات</span>
+    </div>
+
+    <div class="lec-list">
+      <button type="button" class="lec-btn" data-start-lec="7">
+        <div class="lec-info">
+          <span class="lec-num">م7</span>
+          <div class="lec-titles">
+            <div class="lec-name">المحاضرة السابعة</div>
+            <div class="lec-desc">أقسام الكلام وبناء وإعراب الأفعال</div>
+          </div>
+        </div>
+        <div class="lec-right">
+          <span class="lec-count">28 سؤالاً</span>
+          <span class="lec-arrow">←</span>
+        </div>
+      </button>
+
+      <button type="button" class="lec-btn" data-start-lec="8">
+        <div class="lec-info">
+          <span class="lec-num">م8</span>
+          <div class="lec-titles">
+            <div class="lec-name">المحاضرة الثامنة</div>
+            <div class="lec-desc">الألف الممدودة والمقصورة + الشمسية والقمرية</div>
+          </div>
+        </div>
+        <div class="lec-right">
+          <span class="lec-count">20 سؤالاً</span>
+          <span class="lec-arrow">←</span>
+        </div>
+      </button>
+
+      <button type="button" class="lec-btn" data-start-lec="9">
+        <div class="lec-info">
+          <span class="lec-num">م9</span>
+          <div class="lec-titles">
+            <div class="lec-name">المحاضرة التاسعة</div>
+            <div class="lec-desc">الفرق بين الضاد والظاء ومفرداتهما</div>
+          </div>
+        </div>
+        <div class="lec-right">
+          <span class="lec-count">48 سؤالاً</span>
+          <span class="lec-arrow">←</span>
+        </div>
+      </button>
+
+      <button type="button" class="lec-btn" data-start-lec="10">
+        <div class="lec-info">
+          <span class="lec-num">م10</span>
+          <div class="lec-titles">
+            <div class="lec-name">المحاضرة العاشرة</div>
+            <div class="lec-desc">الجموع في اللغة العربية وصعب الجموع</div>
+          </div>
+        </div>
+        <div class="lec-right">
+          <span class="lec-count">28 سؤالاً</span>
+          <span class="lec-arrow">←</span>
+        </div>
+      </button>
+    </div>
+
+    <div class="divider-label">أو الاختبار الكامل</div>
+
+    <button type="button" class="btn-start-main" id="btnStartAll">
+      <span>🎯 كل الأسئلة (الاختبار الشامل)</span>
+      <span class="all-badge">124 سؤالاً ←</span>
+    </button>
+
+    <button type="button" class="quick-opts-toggle" id="btnToggleOpts">
+      <span>⚙️ إعدادات سريعة (اختياري)</span>
+      <span id="optsArrow">▾</span>
+    </button>
+
+    <div class="quick-opts-panel hidden" id="quickOptsPanel">
+      <div class="opt-row">
+        <span>نمط التصحيح</span>
+        <div class="seg-group" id="modeGroup">
+          <button type="button" class="seg-btn active" data-mode="instant">فوري + شرح</button>
+          <button type="button" class="seg-btn" data-mode="exam">امتحان رسمي</button>
+        </div>
       </div>
-    </header>
 
-    <details class="guide-box">
-      <summary>💡 إرشادات مهمة قبل استخراج البيانات وحساب الانحدار (اضغط للقراءة)</summary>
-      <div class="guide-grid">
-        <div class="guide-item">
-          <h3>1) المستقل (X) والتابع (Y)</h3>
-          <p>المربع الأول بكل بطاقة هو <strong style="color:#38bdf8">المستقل (X)</strong> والثاني هو <strong style="color:#c084fc">التابع (Y)</strong> حسب المنطق الاقتصادي.</p>
-        </div>
-        <div class="guide-item">
-          <h3>2) متى نستخدم البنك الدولي؟</h3>
-          <p>البنك الدولي ممتاز وسريع للبيانات الكلية (GDP، التضخم، السكان، البطالة، التجارة، عرض النقد) وتكدر تنزلها Excel، لكن <strong>تأكد من وحدة القياس (دينار مقابل دولار)</strong> ومن موافقة الأستاذ على المصدر الدولي، لأن بعض المواضيع المحلية غير موجودة فيه.</p>
-        </div>
-        <div class="guide-item">
-          <h3>3) الأرقام الفعلية وتصغير المقياس</h3>
-          <p>بالمواضيع المالية اعتمد <strong>الحسابات الفعلية</strong> لا المخططة. وإذا الأرقام بالمليون دينار (8–9 مراتب)، حوّلها إلى <strong>مليار أو تريليون دينار</strong> لتفادي أخطاء الحاسبة عند التربيع.</p>
-        </div>
-        <div class="guide-item">
-          <h3>4) قراءة التنبيهات الملونة</h3>
-          <p><strong style="color:#fbbf24">الأصفر (⚠️):</strong> المتغير اسمه مختلف بالملف الرسمي أو يحتاج جمع/حساب. <strong style="color:#38bdf8">السماوي (📌):</strong> يحدد لك أي عمود تختار داخل الجدول.</p>
+      <div class="opt-row">
+        <span>المؤقت</span>
+        <div class="seg-group" id="timerGroup">
+          <button type="button" class="seg-btn active" data-timer="none">بدون</button>
+          <button type="button" class="seg-btn" data-timer="up">مفتوح</button>
+          <button type="button" class="seg-btn" data-timer="60">60 د</button>
         </div>
       </div>
 
-      <div class="cite-box">
-        <div class="cite-text">
-          <strong>قالب توثيق المصدر أسفل الجدول:</strong> المصدر: من إعداد الطالب بالاعتماد على بيانات (اسم الجهة الرسمية، مثل: البنك المركزي العراقي / هيأة الإحصاء / قاعدة بيانات البنك الدولي)، للسنوات (2015–2020).
-        </div>
-        <button class="copy-btn" id="copyCiteBtn" type="button">نسخ القالب 📋</button>
+      <div class="opt-row">
+        <span>خلط ترتيب الأسئلة</span>
+        <label class="switch">
+          <input type="checkbox" id="chkShuffleQ">
+          <span class="slider"></span>
+        </label>
       </div>
-    </details>
 
-    <section class="controls">
-      <input
-        type="text"
-        id="searchInput"
-        class="search-box"
-        placeholder="ابحث باسم الطالب، رقم التقرير، المتغير، أو المسمى الرسمي (مثال: كرار، الحنطة، الفائض، 29)..."
-      />
-      <div class="filters">
-        <div class="filter-group" id="filterButtons">
-          <button class="filter-btn active" data-filter="all">الكل (37)</button>
-          <button class="filter-btn wb-btn" data-filter="wb">🌍 متوفر بالبنك الدولي</button>
-          <button class="filter-btn warn-btn" data-filter="diff">⚠️ مسمى مختلف / يُحسب</button>
-          <button class="filter-btn" data-filter="cosit">COSIT</button>
-          <button class="filter-btn" data-filter="cbi">CBI</button>
-          <button class="filter-btn" data-filter="mof">MOF</button>
-          <button class="filter-btn" data-filter="other">وزارات أخرى</button>
-        </div>
-        <span class="count-badge" id="resultCount">عرض 37 من 37 تقرير</span>
+      <div class="opt-row">
+        <span>خلط ترتيب الخيارات</span>
+        <label class="switch">
+          <input type="checkbox" id="chkShuffleO">
+          <span class="slider"></span>
+        </label>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
 
-    <main class="grid" id="reportsGrid"></main>
+<!-- ==================== 2. QUIZ SCREEN ==================== -->
+<section id="quiz-screen" class="screen hidden">
+  <header class="quiz-header">
+    <div class="qh-row">
+      <div class="qh-right">
+        <button type="button" class="icon-btn" id="btnHome" title="العودة للأقسام">🏠</button>
+        <button type="button" class="counter-pill" id="btnOpenMapTop" title="افتح خريطة الأسئلة">
+          <span id="lblCounter">1 / 124</span>
+          <span>☰</span>
+        </button>
+      </div>
 
-    <footer>
-      للبحث السريع داخل ملفات PDF، استخدم العدسة واكتب المسمى الموجود في التنبيه — واعتمدوا الفترة الموحدة (2015–2020) للبيانات الفعلية.
-    </footer>
+      <div class="qh-left">
+        <div class="score-chips" id="liveScoreChips">
+          <span class="chip-ok" id="lblOk">✓ 0</span>
+          <span class="chip-bad" id="lblBad">✗ 0</span>
+        </div>
+        <span class="chip-timer hidden" id="lblTimer">00:00</span>
+        <button type="button" class="icon-btn" id="btnFontMinus" title="تصغير الخط">A-</button>
+        <button type="button" class="icon-btn" id="btnFontPlus" title="تكبير الخط">A+</button>
+        <button type="button" class="icon-btn" id="btnQuizTheme" title="تبديل المظهر">☀️</button>
+      </div>
+    </div>
+    <div class="progress-track">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+  </header>
+
+  <main class="q-card" id="questionCard">
+    <div class="q-meta">
+      <span class="q-topic" id="qTopic">الموضوع</span>
+      <div class="q-actions">
+        <button type="button" class="mini-action-btn" id="btnHint" title="إظهار موضع المعلومة في الملزمة">💡 تلميح</button>
+        <button type="button" class="mini-action-btn" id="btnFlag" title="حفظ السؤال للمراجعة">☆ حفظ</button>
+      </div>
+    </div>
+
+    <div class="q-text" id="qText"></div>
+    <div class="hint-box hidden" id="hintBox"></div>
+
+    <div class="options-list" id="optionsList"></div>
+
+    <div class="exp-box hidden" id="expBox">
+      <div class="exp-title" id="expTitle"></div>
+      <p class="exp-text" id="expText"></p>
+      <div class="exp-ref" id="expRef"></div>
+    </div>
+  </main>
+
+  <nav class="bottom-nav">
+    <div class="bn-inner">
+      <button type="button" class="nav-btn" id="btnPrev">→ السابق</button>
+      <button type="button" class="nav-btn" id="btnOpenMapBot">الأسئلة</button>
+      <button type="button" class="nav-btn primary" id="btnNext">التالي ←</button>
+    </div>
+  </nav>
+</section>
+
+<!-- ==================== 3. RESULT SCREEN ==================== -->
+<section id="result-screen" class="screen hidden">
+  <div class="res-card">
+    <div class="score-ring" id="scoreRing">
+      <div class="score-pct" id="resPct">0%</div>
+      <div class="score-grade" id="resGrade">—</div>
+    </div>
+
+    <h2 style="margin:0 0 6px; font-size:20px;" id="resTitle">نتيجة الاختبار</h2>
+    <p style="margin:0; font-size:14px; color:var(--text-muted);" id="resSummary"></p>
+
+    <div class="res-stats">
+      <div class="stat-box">
+        <div class="stat-val" style="color:var(--green);" id="statCorrect">0</div>
+        <div class="stat-lbl">صحيحة</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-val" style="color:var(--red);" id="statWrong">0</div>
+        <div class="stat-lbl">خاطئة</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-val" style="color:var(--primary);" id="statOutOf10">0 / 10</div>
+        <div class="stat-lbl">الدرجة من 10</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-val" id="statTime">00:00</div>
+        <div class="stat-lbl">الوقت</div>
+      </div>
+    </div>
+
+    <div class="res-actions">
+      <button type="button" class="res-btn retry-wrong hidden" id="btnRetryWrong">🔁 إعادة الأخطاء فقط</button>
+      <button type="button" class="res-btn hidden" id="btnRetryFlagged">⭐ مراجعة المحفوظة</button>
+      <button type="button" class="res-btn primary" id="btnNewQuiz">🔄 إعادة هذا القسم</button>
+      <button type="button" class="res-btn" id="btnBackHomeFromRes">🏠 الأقسام</button>
+    </div>
   </div>
 
-  <script>
-    const S = {
-      COSIT: { name: "هيأة الإحصاء COSIT", url: "https://www.cosit.gov.iq/ar/", searchDomain: "cosit.gov.iq", key: "cosit", cls: "tag-cosit" },
-      CBI:   { name: "البنك المركزي CBI",  url: "https://cbiraq.org/",           searchDomain: "cbi.iq",       key: "cbi",   cls: "tag-cbi"   },
-      MOF:   { name: "وزارة المالية MOF",  url: "https://mof.gov.iq/",           searchDomain: "mof.gov.iq",   key: "mof",   cls: "tag-mof"   },
-      MOP:   { name: "وزارة التخطيط MOP",  url: "https://mop.gov.iq/",           searchDomain: "mop.gov.iq",   key: "other", cls: "tag-other" },
-      MOH:   { name: "وزارة الصحة MOH",    url: "https://moh.gov.iq/",           searchDomain: "moh.gov.iq",   key: "other", cls: "tag-other" },
-      MOWR:  { name: "الموارد المائية MOWR", url: "https://mowr.gov.iq/",        searchDomain: "mowr.gov.iq",  key: "other", cls: "tag-other" }
-    };
+  <div class="filter-bar" id="reviewFilters">
+    <button type="button" class="filter-chip active" data-filter="all">الكل</button>
+    <button type="button" class="filter-chip" data-filter="wrong">الخاطئة</button>
+    <button type="button" class="filter-chip" data-filter="correct">الصحيحة</button>
+    <button type="button" class="filter-chip" data-filter="flagged">المحفوظة ⭐</button>
+  </div>
 
-    // wb: { code: "WDI_CODE", note?: "..." } للرابط المباشر لجدول العراق في البنك الدولي
-    // أو { q: "search query" } للبحث في تقارير البنك الدولي للمتغيرات المحلية
-    const reports = [
-      {
-        id: 1,
-        students: "اسيل نعيم - اسراء جاسم",
-        title: "تحليل العلاقة الاقتصادية بين الفقر والبطالة في العراق",
-        x: {
-          name: "معدل البطالة", src: S.MOP,
-          path: "تقارير وزارة التخطيط والباب الثاني (القوى العاملة) في COSIT",
-          diff: false,
-          alias: "«معدل البطالة للسكان (15 سنة فأكثر) (%)».",
-          siteQ: "البطالة", smartQ: "معدل البطالة العراق الجهاز المركزي للاحصاء",
-          wb: { code: "SL.UEM.TOTL.ZS", note: "سلسلة سنوية مكتملة (تقديرات منظمة العمل الدولية)." }
-        },
-        y: {
-          name: "معدل الفقر", src: S.COSIT,
-          path: "مؤشرات التنمية البشرية ومسوح الفقر (وتقارير وزارة التخطيط)",
-          diff: true,
-          alias: "«نسبة الفقر / نسبة السكان تحت خط الفقر الوطني (%)» — لا يُنشر كل سنة بشكل منتظم، فتُستكمل السنوات من تقارير وزارة التخطيط.",
-          siteQ: "الفقر", smartQ: "نسبة الفقر العراق وزارة التخطيط 2015 2020",
-          wb: { code: "SI.POV.NAHC", note: "متقطعة في البنك الدولي أيضاً لقلة المسوح الميدانية في العراق." }
-        }
-      },
-      {
-        id: 2,
-        students: "ام البنين جواد - ام البنين حيدر",
-        title: "تحليل العلاقة الاقتصادية بين عدد السكان ومعدل الادخار في العراق",
-        x: {
-          name: "عدد السكان", src: S.COSIT,
-          path: "المجموعة الإحصائية ← الباب الثاني: تقديرات السكان",
-          diff: true,
-          alias: "«تقديرات السكان لمنتصف السنة (الإجمالي)».",
-          siteQ: "تقديرات السكان", smartQ: "تقديرات السكان العراق الجهاز المركزي للاحصاء",
-          wb: { code: "SP.POP.TOTL" }
-        },
-        y: {
-          name: "معدل الادخار", src: S.COSIT,
-          path: "الباب الرابع عشر: الحسابات القومية",
-          diff: true,
-          alias: "لا يوجد جاهزاً باسم «معدل الادخار»؛ يُحسب من الحسابات القومية: (الادخار = الدخل المتاح − الاستهلاك النهائي) ثم (الادخار ÷ الدخل المتاح × 100).",
-          siteQ: "الحسابات القومية", smartQ: "الحسابات القومية الدخل المتاح الاستهلاك النهائي العراق",
-          wb: { code: "NY.GDS.TOTL.ZS", note: "متوفر جاهزاً كـ «إجمالي المدخرات المحلية (% من الناتج المحلي)»." }
-        }
-      },
-      {
-        id: 3,
-        students: "ايات فرحان - بتول علي",
-        title: "تحليل العلاقة الاقتصادية بين العملة في التداول وعرض النقد في العراق",
-        x: {
-          name: "العملة في التداول", src: S.CBI,
-          path: "cbiraq.org ← الإحصاءات النقدية والمصرفية ← عرض النقد",
-          diff: true,
-          alias: "تظهر أحياناً باسم «العملة خارج المصارف» أو «العملة في التداول» (اختر «العملة خارج المصارف» لأنها المكون الرسمي ضمن عرض النقد).",
-          siteQ: "العملة خارج المصارف", smartQ: "العملة خارج المصارف عرض النقد البنك المركزي العراقي",
-          wb: { q: "Iraq currency in circulation" }
-        },
-        y: {
-          name: "عرض النقد", src: S.CBI,
-          path: "cbiraq.org ← الإحصاءات النقدية ← عرض النقد",
-          diff: false,
-          alias: "«عرض النقد بمعناه الضيق (M1)» أو «بمعناه الواسع (M2)» — اختر واحداً وثبت عليه بكل السنوات.",
-          siteQ: "عرض النقد", smartQ: "عرض النقد M1 M2 البنك المركزي العراقي",
-          wb: { code: "FM.LBL.BMNY.CN", note: "عرض النقد بالمعنى الواسع بالدينار العراقي (العملة المحلية)." }
-        }
-      },
-      {
-        id: 4,
-        students: "بنين ثجيل - بنين عباس",
-        title: "تحليل العلاقة الاقتصادية بين الناتج المحلي الإجمالي ومتوسط نصيب الفرد منه",
-        x: {
-          name: "الناتج المحلي الإجمالي", src: S.COSIT,
-          path: "الباب الرابع عشر: الحسابات القومية ← تقارير الناتج المحلي",
-          diff: false,
-          alias: "«الناتج المحلي الإجمالي بالأسعار الجارية (متضمن النفط الخام)».",
-          siteQ: "الناتج المحلي الاجمالي", smartQ: "الناتج المحلي الإجمالي العراق الجهاز المركزي للاحصاء",
-          wb: { code: "NY.GDP.MKTP.CN", note: "بالدينار العراقي بالأسعار الجارية (العملة المحلية)." }
-        },
-        y: {
-          name: "متوسط نصيب الفرد منه", src: S.COSIT,
-          path: "الباب الرابع عشر: الحسابات القومية ← متوسط نصيب الفرد",
-          diff: false,
-          alias: "«متوسط نصيب الفرد من الناتج المحلي الإجمالي (بالألف دينار)» — تأكد أنه بالأسعار الجارية أيضاً.",
-          siteQ: "نصيب الفرد", smartQ: "متوسط نصيب الفرد من الناتج المحلي الإجمالي العراق",
-          wb: { code: "NY.GDP.PCAP.CN", note: "بالدينار العراقي بالأسعار الجارية." }
-        }
-      },
-      {
-        id: 5,
-        students: "بنين نعيم - تبارك حيدر",
-        title: "تحليل العلاقة الاقتصادية بين كمية الغاز الطبيعي المحروق وعدد الإصابات بالأمراض السرطانية في العراق",
-        x: {
-          name: "كمية الغاز الطبيعي المحروق", src: S.COSIT,
-          path: "الباب الثامن عشر: الإحصاءات النفطية / مؤشرات البيئة",
-          diff: true,
-          alias: "«الغاز الطبيعي المحروق» ضمن جدول «الغاز الطبيعي المنتج والمستثمر والمحروق» (وحدة القياس: مقمق).",
-          siteQ: "الغاز الطبيعي", smartQ: "الغاز الطبيعي المحروق العراق الجهاز المركزي للاحصاء",
-          wb: { q: "Iraq gas flaring GGFR", note: "البنك الدولي ينشر تقارير حرق الغاز العالمية (GGFR) للعراق." }
-        },
-        y: {
-          name: "عدد الإصابات بالسرطان", src: S.MOH,
-          path: "التقرير الإحصائي السنوي لمجلس السرطان العراقي (وزارة الصحة)",
-          diff: true,
-          alias: "«إجمالي حالات السرطان الجديدة المسجلة في العراق» في التقرير السنوي لمجلس السرطان العراقي.",
-          siteQ: "مجلس السرطان", smartQ: "التقرير السنوي مجلس السرطان العراقي وزارة الصحة",
-          wb: { q: "Iraq cancer incidence" }
-        }
-      },
-      {
-        id: 6,
-        students: "تمارا حيدر - حنين نعيم",
-        title: "تحليل العلاقة الاقتصادية بين الدخل القومي ومتوسط نصيب الفرد منه في العراق",
-        x: {
-          name: "الدخل القومي", src: S.COSIT,
-          path: "الباب الرابع عشر: الحسابات القومية ← تقارير الدخل القومي",
-          diff: false,
-          alias: "«الدخل القومي بالأسعار الجارية» (أو «صافي الدخل القومي») — اختر نفس العمود المتطابق مع متوسط نصيب الفرد.",
-          siteQ: "الدخل القومي", smartQ: "الدخل القومي العراق الجهاز المركزي للاحصاء",
-          wb: { code: "NY.GNP.MKTP.CN", note: "إجمالي الدخل القومي بالدينار العراقي بالأسعار الجارية." }
-        },
-        y: {
-          name: "متوسط نصيب الفرد من الدخل القومي", src: S.COSIT,
-          path: "الباب الرابع عشر: الحسابات القومية ← متوسط نصيب الفرد",
-          diff: false,
-          alias: "«متوسط نصيب الفرد من الدخل القومي (بالأسعار الجارية)».",
-          siteQ: "الدخل القومي نصيب الفرد", smartQ: "متوسط نصيب الفرد من الدخل القومي العراق",
-          wb: { code: "NY.GNP.PCAP.CN", note: "بالدينار العراقي بالأسعار الجارية." }
-        }
-      },
-      {
-        id: 7,
-        students: "حسن سعيد - حيدر جودة",
-        title: "تحليل العلاقة الاقتصادية بين معدل البطالة والناتج المحلي الإجمالي",
-        x: {
-          name: "الناتج المحلي الإجمالي", src: S.COSIT,
-          path: "الباب الرابع عشر: الحسابات القومية (أو cbiraq.org)",
-          diff: false,
-          alias: "«الناتج المحلي الإجمالي بالأسعار الجارية (متضمن النفط)» — (حسب قانون أوكن الناتج يؤثر على البطالة).",
-          siteQ: "الناتج المحلي الاجمالي", smartQ: "الناتج المحلي الإجمالي العراق النشرة الإحصائية",
-          wb: { code: "NY.GDP.MKTP.CN" }
-        },
-        y: {
-          name: "معدل البطالة", src: S.COSIT,
-          path: "الباب الثاني: القوى العاملة (وتقارير وزارة التخطيط)",
-          diff: false,
-          alias: "«معدل البطالة للسكان (15 سنة فأكثر) (%)».",
-          siteQ: "القوى العاملة", smartQ: "معدل البطالة العراق وزارة التخطيط",
-          wb: { code: "SL.UEM.TOTL.ZS" }
-        }
-      },
-      {
-        id: 8,
-        students: "رقية رعد - رقية مازن",
-        title: "تحليل العلاقة الاقتصادية بين الصادرات والناتج المحلي الإجمالي في العراق",
-        x: {
-          name: "الصادرات", src: S.COSIT,
-          path: "الباب الثالث عشر: التجارة الخارجية (أو ميزان المدفوعات في CBI)",
-          diff: true,
-          alias: "«إجمالي الصادرات السلعية (النفطية + غير النفطية)» — انتبه للعملة: إذا كانت بالدولار حوّلها للدينار لتتطابق مع الناتج المحلي.",
-          siteQ: "التجارة الخارجية", smartQ: "إجمالي الصادرات العراق التجارة الخارجية cosit",
-          wb: { code: "NE.EXP.GNFS.CN", note: "صادرات السلع والخدمات بالدينار العراقي بالأسعار الجارية." }
-        },
-        y: {
-          name: "الناتج المحلي الإجمالي", src: S.COSIT,
-          path: "الباب الرابع عشر: الحسابات القومية",
-          diff: false,
-          alias: "«الناتج المحلي الإجمالي بالأسعار الجارية» (بنفس عملة الصادرات).",
-          siteQ: "الناتج المحلي الاجمالي", smartQ: "الناتج المحلي الإجمالي العراق الجهاز المركزي للاحصاء",
-          wb: { code: "NY.GDP.MKTP.CN" }
-        }
-      },
-      {
-        id: 9,
-        students: "رقية نجاح - روسم غزوان",
-        title: "تحليل العلاقة الاقتصادية بين الإيرادات النفطية والإنفاق الحكومي",
-        x: {
-          name: "الإيرادات النفطية", src: S.CBI,
-          path: "cbiraq.org ← المالية العامة ← الإيرادات العامة",
-          diff: false,
-          alias: "«الإيرادات النفطية الفعلية» (وليس المخططة في قانون الموازنة).",
-          siteQ: "الإيرادات النفطية", smartQ: "الإيرادات النفطية العراق البنك المركزي وزارة المالية",
-          wb: { q: "Iraq Economic Monitor oil revenue", note: "يُذكر في تقارير مرصد العراق الاقتصادي، لكن CBI/MOF أدق كسلسلة بالدينار." }
-        },
-        y: {
-          name: "الإنفاق الحكومي", src: S.MOF,
-          path: "وزارة المالية ← دائرة المحاسبة / الموازنة المفتوحة (أو cbiraq.org)",
-          diff: true,
-          alias: "يُكتب بالجدول باسم «إجمالي النفقات العامة الفعلية (جارية + استثمارية)» وليس «الإنفاق الحكومي».",
-          siteQ: "الموازنة المفتوحة", smartQ: "إجمالي النفقات الفعلية العراق وزارة المالية",
-          wb: { code: "GC.XPN.TOTL.CN", note: "النفقات بالدينار — قد توجد سنوات ناقصة فتُستكمل من CBI." }
-        }
-      },
-      {
-        id: 10,
-        students: "زهراء قاسم - زهراء كريم",
-        title: "تحليل العلاقة الاقتصادية بين عدد السكان وحجم القوة العاملة",
-        x: {
-          name: "عدد السكان", src: S.COSIT,
-          path: "الباب الثاني: تقديرات السكان السنوية",
-          diff: true,
-          alias: "«تقديرات السكان لمنتصف السنة (الإجمالي)».",
-          siteQ: "تقديرات السكان", smartQ: "تقديرات السكان العراق الجهاز المركزي للاحصاء",
-          wb: { code: "SP.POP.TOTL" }
-        },
-        y: {
-          name: "حجم القوة العاملة", src: S.COSIT,
-          path: "الباب الثاني: إحصاءات السكان والقوى العاملة",
-          diff: true,
-          alias: "تظهر أحياناً باسم «السكان النشيطون اقتصادياً (15 سنة فأكثر)» أو «إجمالي القوة العاملة (المشتغلون + العاطلون)».",
-          siteQ: "القوى العاملة", smartQ: "السكان النشيطون اقتصاديا القوى العاملة العراق",
-          wb: { code: "SL.TLF.TOTL.IN" }
-        }
-      },
-      {
-        id: 11,
-        students: "زينب صادق - زينب حسن",
-        title: "تحليل العلاقة الاقتصادية بين كمية الأمطار والإنتاج الزراعي",
-        x: {
-          name: "كمية الأمطار", src: S.COSIT,
-          path: "الباب الأول: الأحوال الطبيعية والمناخية ← الأمطار",
-          diff: true,
-          alias: "«المجموع السنوي لكميات الأمطار الساقطة (ملم) حسب محطات الأنواء الجوية» — خذ المعدل العام للمحطات (أو محطة رئيسية محددة).",
-          siteQ: "الاحوال الطبيعية", smartQ: "كمية الأمطار السنوية العراق المجموعة الإحصائية",
-          wb: { q: "Iraq annual precipitation climate knowledge portal", note: "البنك الدولي لا ينشر سلسلة سنوية للأمطار في WDI، موجودة في COSIT أو بوابة المناخ." }
-        },
-        y: {
-          name: "الإنتاج الزراعي", src: S.COSIT,
-          path: "الباب الرابع عشر (الحسابات القومية) أو الباب الثالث (الزراعة)",
-          diff: true,
-          alias: "الأدق كرقم واحد شامل: «الناتج المحلي لقطاع الزراعة والغابات والصيد (مليون دينار)» في الباب الرابع عشر.",
-          siteQ: "الاحصاءات الزراعية", smartQ: "الناتج المحلي قطاع الزراعة والغابات العراق cosit",
-          wb: { code: "NV.AGR.TOTL.CN", note: "القيمة المضافة للزراعة والغابات والصيد بالدينار العراقي." }
-        }
-      },
-      {
-        id: 12,
-        students: "زينب صالح - زينب صبري",
-        title: "تحليل العلاقة الاقتصادية بين الواردات والناتج المحلي الإجمالي",
-        x: {
-          name: "الناتج المحلي الإجمالي", src: S.COSIT,
-          path: "الباب الرابع عشر: الحسابات القومية",
-          diff: false,
-          alias: "«الناتج المحلي الإجمالي بالأسعار الجارية» (اقتصادياً الدخل/الناتج هو المحدد الرئيسي للطلب على الاستيرادات).",
-          siteQ: "الناتج المحلي الاجمالي", smartQ: "الناتج المحلي الإجمالي العراق cosit",
-          wb: { code: "NY.GDP.MKTP.CN" }
-        },
-        y: {
-          name: "الواردات", src: S.COSIT,
-          path: "الباب الثالث عشر: التجارة الخارجية (أو ميزان المدفوعات في CBI)",
-          diff: true,
-          alias: "في النشرات العراقية لا يكتبون «الواردات»، بل يكتبونها باسم «الاستيرادات» أو «إجمالي الاستيرادات السلعية» (ووحّد العملة مع الناتج).",
-          siteQ: "الاستيرادات", smartQ: "الاستيرادات العراق التجارة الخارجية cosit",
-          wb: { code: "NE.IMP.GNFS.CN", note: "واردات السلع والخدمات بالدينار العراقي بالأسعار الجارية." }
-        }
-      },
-      {
-        id: 13,
-        students: "زينب صدام - زينب ناصر",
-        title: "تحليل العلاقة الاقتصادية بين المساحة المزروعة وإنتاج محصول القمح",
-        x: {
-          name: "المساحة المزروعة بالقمح", src: S.COSIT,
-          path: "الباب الثالث: الإحصاءات الزراعية ← تقارير الحنطة والشعير",
-          diff: true,
-          alias: "في العراق لا يُكتب «القمح» بل يُكتب «الحنطة» ← ابحث عن «المساحة المزروعة بمحصول الحنطة (بالدونم)».",
-          siteQ: "الحنطة", smartQ: "المساحة المزروعة الحنطة العراق الجهاز المركزي للاحصاء",
-          wb: { q: "Iraq wheat cultivated area" }
-        },
-        y: {
-          name: "إنتاج محصول القمح", src: S.COSIT,
-          path: "الباب الثالث: الإحصاءات الزراعية ← تقارير الحنطة والشعير",
-          diff: true,
-          alias: "ابحث عنه باسم «الإنتاج المقدر لمحصول الحنطة (بالطن)».",
-          siteQ: "انتاج الحنطة", smartQ: "تقرير إنتاج الحنطة والشعير الجهاز المركزي للاحصاء",
-          wb: { q: "Iraq wheat production" }
-        }
-      },
-      {
-        id: 14,
-        students: "سارة هليل - فاطمة عامر",
-        title: "تحليل العلاقة الاقتصادية بين معدل التضخم والإنفاق الاستهلاكي في العراق",
-        x: {
-          name: "معدل التضخم", src: S.COSIT,
-          path: "الباب السابع: الأرقام القياسية للأسعار (أو cbiraq.org)",
-          diff: true,
-          alias: "يظهر باسم «معدل التضخم السنوي (%)» أو «نسبة التغير السنوي في الرقم القياسي العام لأسعار المستهلك (CPI)».",
-          siteQ: "الارقام القياسية", smartQ: "معدل التضخم السنوي العراق البنك المركزي",
-          wb: { code: "FP.CPI.TOTL.ZG" }
-        },
-        y: {
-          name: "الإنفاق الاستهلاكي", src: S.COSIT,
-          path: "الباب الرابع عشر: الحسابات القومية ← الإنفاق على الناتج المحلي",
-          diff: true,
-          alias: "«الإنفاق الاستهلاكي النهائي الإجمالي» (مجموع الإنفاق الاستهلاكي العائلي + الحكومي).",
-          siteQ: "الحسابات القومية", smartQ: "الإنفاق الاستهلاكي النهائي العراق الجهاز المركزي للاحصاء",
-          wb: { code: "NE.CON.TOTL.CN", note: "الإنفاق الاستهلاكي النهائي بالدينار العراقي بالأسعار الجارية." }
-        }
-      },
-      {
-        id: 15,
-        students: "شهد عصام - صفاء محمد",
-        title: "تحليل العلاقة الاقتصادية بين المساحة المزروعة وإنتاج محصول الشعير",
-        x: {
-          name: "المساحة المزروعة بالشعير", src: S.COSIT,
-          path: "الباب الثالث: الإحصاءات الزراعية ← تقارير الحنطة والشعير",
-          diff: false,
-          alias: "«المساحة المزروعة بمحصول الشعير (بالدونم)» — موجودة بجدول منفصل داخل تقرير الحنطة والشعير.",
-          siteQ: "الشعير", smartQ: "المساحة المزروعة الشعير العراق الجهاز المركزي للاحصاء",
-          wb: { q: "Iraq barley area" }
-        },
-        y: {
-          name: "إنتاج محصول الشعير", src: S.COSIT,
-          path: "الباب الثالث: الإحصاءات الزراعية ← تقارير الحنطة والشعير",
-          diff: false,
-          alias: "«الإنتاج المقدر لمحصول الشعير (بالطن)».",
-          siteQ: "الحنطة والشعير", smartQ: "إنتاج الشعير العراق الجهاز المركزي للاحصاء",
-          wb: { q: "Iraq barley production" }
-        }
-      },
-      {
-        id: 16,
-        students: "شهد نصير - فاطمة بشار",
-        title: "تحليل العلاقة الاقتصادية بين الدين العام والإنفاق الحكومي",
-        x: {
-          name: "الإنفاق الحكومي", src: S.MOF,
-          path: "وزارة المالية ← الموازنة المفتوحة (أو المالية العامة في cbiraq.org)",
-          diff: true,
-          alias: "يُكتب باسم «إجمالي النفقات العامة الفعلية» (التوسع بالإنفاق هو الدافع الرئيسي لتراكم الدين العام).",
-          siteQ: "النفقات", smartQ: "النفقات العامة الفعلية العراق البنك المركزي",
-          wb: { code: "GC.XPN.TOTL.CN", note: "قد توجد سنوات ناقصة، المصدر الأدق CBI/MOF." }
-        },
-        y: {
-          name: "الدين العام", src: S.CBI,
-          path: "cbiraq.org أو النشرة الإحصائية السنوية في cbi.iq",
-          diff: true,
-          alias: "قد ينفصل إلى «الدين العام الداخلي» (بالدينار) و«الدين العام الخارجي» (أحياناً بالدولار)، فتوحّد العملة وتجمعهما معاً.",
-          siteQ: "الدين العام", smartQ: "الدين العام الداخلي الخارجي العراق البنك المركزي",
-          wb: { code: "DT.DOD.DECT.CD", note: "انتبه: هذا المؤشر يعرض «الدين الخارجي فقط» بالدولار ولا يشمل الدين الداخلي." }
-        }
-      },
-      {
-        id: 17,
-        students: "محمد علي - منتظر جابر",
-        title: "تحليل العلاقة الاقتصادية بين سعر الصرف ومعدل التضخم",
-        x: {
-          name: "سعر الصرف", src: S.CBI,
-          path: "cbiraq.org ← أسعار الصرف (أو النشرة الإحصائية في cbi.iq)",
-          diff: true,
-          alias: "اختر «متوسط سعر الصرف في السوق الموازي (السوق المحلي)»؛ لا تختر السعر الرسمي لأنه ثابت لسنوات (1182/1190) فينتج عنه خطأ بالانحدار (قسمة على صفر).",
-          siteQ: "سعر الصرف", smartQ: "سعر الصرف الموازي السنوي العراق البنك المركزي",
-          wb: { code: "PA.NUS.FCRF", note: "انتبه: البنك الدولي ينشر السعر «الرسمي» فقط (ثابت لسنوات)، فالموازي يُؤخذ من CBI." }
-        },
-        y: {
-          name: "معدل التضخم", src: S.COSIT,
-          path: "الباب السابع: الأرقام القياسية للأسعار (أو cbiraq.org)",
-          diff: true,
-          alias: "«معدل التضخم السنوي (%)» أو «نسبة التغير في الرقم القياسي لأسعار المستهلك».",
-          siteQ: "التضخم", smartQ: "معدل التضخم العراق البنك المركزي النشرة الإحصائية",
-          wb: { code: "FP.CPI.TOTL.ZG" }
-        }
-      },
-      {
-        id: 18,
-        students: "نور الهدى هادي - وضحة توفيق",
-        title: "تحليل العلاقة الاقتصادية بين عرض النقد والناتج المحلي الإجمالي",
-        x: {
-          name: "عرض النقد", src: S.CBI,
-          path: "cbiraq.org ← الإحصاءات النقدية ← عرض النقد",
-          diff: false,
-          alias: "«عرض النقد بمعناه الواسع (M2)» (هو الأنسب للربط مع الناتج المحلي الإجمالي).",
-          siteQ: "عرض النقد", smartQ: "عرض النقد M2 العراق البنك المركزي العراقي",
-          wb: { code: "FM.LBL.BMNY.CN", note: "عرض النقد الواسع بالدينار العراقي." }
-        },
-        y: {
-          name: "الناتج المحلي الإجمالي", src: S.CBI,
-          path: "cbiraq.org ← الحسابات القومية (مطابقة لبيانات COSIT)",
-          diff: false,
-          alias: "«الناتج المحلي الإجمالي بالأسعار الجارية».",
-          siteQ: "الناتج المحلي", smartQ: "الناتج المحلي الإجمالي العراق النشرة الإحصائية السنوية",
-          wb: { code: "NY.GDP.MKTP.CN" }
-        }
-      },
-      {
-        id: 19,
-        students: "أسماء ماجد",
-        title: "تحليل العلاقة الاقتصادية بين المساحة المزروعة وإنتاج التمور",
-        x: {
-          name: "المساحة المزروعة بالتمور", src: S.COSIT,
-          path: "الباب الثالث: الإحصاءات الزراعية ← تقارير إنتاج التمور",
-          diff: true,
-          alias: "في تقارير COSIT للتمور غالباً لا تُذكر المساحة بالدونم بل تُكتب «أعداد النخيل المثمر» أو «عدد أشجار النخيل».",
-          siteQ: "التمور", smartQ: "تقرير إنتاج التمور أعداد النخيل العراق cosit",
-          wb: { q: "Iraq dates palm cultivated area" }
-        },
-        y: {
-          name: "إنتاج التمور", src: S.COSIT,
-          path: "الباب الثالث: الإحصاءات الزراعية ← تقارير إنتاج التمور",
-          diff: false,
-          alias: "«الإنتاج المقدر من التمور (بالطن)».",
-          siteQ: "انتاج التمور", smartQ: "إنتاج التمور العراق الجهاز المركزي للاحصاء",
-          wb: { q: "Iraq dates production" }
-        }
-      },
-      {
-        id: 20,
-        students: "بشرى علي - بتول ياس",
-        title: "تحليل العلاقة الاقتصادية بين الإنتاج الزراعي وحجم الصادرات الزراعية",
-        x: {
-          name: "الإنتاج الزراعي", src: S.COSIT,
-          path: "الباب الرابع عشر (الحسابات القومية) أو الباب الثالث (الزراعة)",
-          diff: true,
-          alias: "الأفضل والأشمل: «الناتج المحلي لقطاع الزراعة والغابات والصيد (مليون دينار)» في الحسابات القومية.",
-          siteQ: "الاحصاءات الزراعية", smartQ: "الناتج المحلي قطاع الزراعة العراق cosit",
-          wb: { code: "NV.AGR.TOTL.CN", note: "القيمة المضافة لقطاع الزراعة بالدينار العراقي." }
-        },
-        y: {
-          name: "حجم الصادرات الزراعية", src: S.COSIT,
-          path: "الباب الثالث عشر: التجارة الخارجية ← الصادرات حسب الأقسام",
-          diff: true,
-          alias: "لا يوجد عمود باسم «الصادرات الزراعية» مباشرة؛ ابحث في الصادرات غير النفطية عن قسم «الأغذية والحيوانات الحية» (والتمور).",
-          siteQ: "التجارة الخارجية", smartQ: "الأغذية والحيوانات الحية الصادرات العراق cosit",
-          wb: { q: "Iraq agricultural food exports" }
-        }
-      },
-      {
-        id: 21,
-        students: "حيدر جبار - رحيم احمد",
-        title: "تحليل العلاقة الاقتصادية بين الإنفاق على التعليم والنمو الاقتصادي",
-        x: {
-          name: "الإنفاق على التعليم", src: S.MOF,
-          path: "وزارة المالية ← الموازنة العامة / الحسابات الفعلية",
-          diff: true,
-          alias: "لا يوجد صف جاهز بهذا الاسم؛ لازم تجمع: «نفقات وزارة التربية + نفقات وزارة التعليم العالي والبحث العلمي» من جداول الموازنة.",
-          siteQ: "التربية", smartQ: "موازنة وزارة التربية والتعليم العالي العراق وزارة المالية",
-          wb: { code: "SE.XPD.TOTL.GD.ZS", note: "كنسبة من الناتج المحلي (وتوجد سنوات مفقودة للعراق فالمصدر المحلي أدق)." }
-        },
-        y: {
-          name: "النمو الاقتصادي", src: S.COSIT,
-          path: "الباب الرابع عشر: الحسابات القومية",
-          diff: true,
-          alias: "«معدل النمو السنوي للناتج المحلي الإجمالي (%)» — وإن لم يُنشر جاهزاً يُحسب من تغير الناتج بين كل سنتين.",
-          siteQ: "الناتج المحلي الاجمالي", smartQ: "معدل النمو الاقتصادي العراق الناتج المحلي البنك المركزي",
-          wb: { code: "NY.GDP.MKTP.KD.ZG", note: "معدل نمو الناتج المحلي الحقيقي السنوي (%)." }
-        }
-      },
-      {
-        id: 22,
-        students: "رسول فليح - زين العابدين احمد",
-        title: "تحليل العلاقة الاقتصادية بين النفقات الاستثمارية واجمالي النفقات في العراق",
-        x: {
-          name: "إجمالي النفقات", src: S.CBI,
-          path: "cbiraq.org ← المالية العامة ← النفقات العامة",
-          diff: false,
-          alias: "«إجمالي النفقات العامة الفعلية (جارية + استثمارية)».",
-          siteQ: "النشرة الإحصائية السنوية", smartQ: "النفقات العامة الفعلية العراق البنك المركزي",
-          wb: { code: "GC.XPN.TOTL.CN" }
-        },
-        y: {
-          name: "النفقات الاستثمارية", src: S.MOF,
-          path: "وزارة المالية ← دائرة المحاسبة (أو المالية العامة في cbiraq.org)",
-          diff: false,
-          alias: "«النفقات الاستثمارية الفعلية» (وتسمى أحياناً «النفقات الرأسمالية»).",
-          siteQ: "الاستثمارية", smartQ: "النفقات الاستثمارية الفعلية العراق وزارة المالية",
-          wb: { q: "Iraq capital investment expenditure" }
-        }
-      },
-      {
-        id: 23,
-        students: "سجاد ياسر - سيف فلاح",
-        title: "تحليل العلاقة الاقتصادية بين النفقات العامة والدين العام في العراق",
-        x: {
-          name: "النفقات العامة", src: S.CBI,
-          path: "cbiraq.org ← المالية العامة (أو الموازنة المفتوحة في MOF)",
-          diff: false,
-          alias: "«إجمالي النفقات العامة الفعلية».",
-          siteQ: "النشرة الإحصائية السنوية", smartQ: "النفقات العامة الفعلية العراق البنك المركزي",
-          wb: { code: "GC.XPN.TOTL.CN" }
-        },
-        y: {
-          name: "الدين العام", src: S.CBI,
-          path: "cbiraq.org / النشرة الإحصائية السنوية في cbi.iq",
-          diff: true,
-          alias: "يُجمع من جدولين إذا كانا منفصلين: «الدين العام الداخلي + الدين العام الخارجي» بعد توحيد العملة (كلاهما بالدينار).",
-          siteQ: "الدين العام", smartQ: "الدين العام العراق البنك المركزي العراقي",
-          wb: { code: "DT.DOD.DECT.CD", note: "الدين الخارجي فقط بالدولار — الدين الإجمالي الكامل يُؤخذ من CBI." }
-        }
-      },
-      {
-        id: 24,
-        students: "شهد سعدون - شهد عبد الهادي",
-        title: "تحليل العلاقة الاقتصادية بين الإيرادات المائية السنوية وكمية المياه الداخلة إلى الأهوار",
-        x: {
-          name: "الإيرادات المائية السنوية", src: S.MOWR,
-          path: "وزارة الموارد المائية (أو مؤشرات البيئة في COSIT)",
-          diff: true,
-          alias: "تُكتب رسمياً باسم «الواردات المائية السنوية (مليار م³)» لنهري دجلة والفرات عند الحدود العراقية.",
-          siteQ: "الواردات المائية", smartQ: "الواردات المائية السنوية العراق وزارة الموارد المائية",
-          wb: { q: "Iraq Tigris Euphrates water inflow" }
-        },
-        y: {
-          name: "كمية المياه الداخلة للأهوار", src: S.MOWR,
-          path: "وزارة الموارد المائية ← مركز إنعاش الأهوار والأراضي الرطبة",
-          diff: true,
-          alias: "تظهر باسم «الإطلاقات المائية المغذية للأهوار» أو «التصاريف المائية الداخلة للأهوار» (وليس نسبة الإغمار المئوية).",
-          siteQ: "الأهوار", smartQ: "الإطلاقات المائية الأهوار العراق وزارة الموارد المائية",
-          wb: { q: "Iraq marshes water inflow" }
-        }
-      },
-      {
-        id: 25,
-        students: "عبد الكريم احمد - عبد الله سلمان",
-        title: "تحليل العلاقة الاقتصادية بين أعداد السيارات في العراق وحوادث الطرق المسجلة",
-        x: {
-          name: "أعداد السيارات", src: S.COSIT,
-          path: "الباب السادس: إحصاءات النقل والاتصالات ← السيارات",
-          diff: true,
-          alias: "«أعداد السيارات المسجلة في القطاع الخاص» (أو إجمالي المركبات — وانتبه بالهامش إذا كانت لا تشمل إقليم كردستان).",
-          siteQ: "السيارات", smartQ: "أعداد السيارات في العراق الجهاز المركزي للاحصاء",
-          wb: { q: "Iraq registered vehicles" }
-        },
-        y: {
-          name: "حوادث الطرق المسجلة", src: S.COSIT,
-          path: "الباب السادس: إحصاءات النقل ← تقارير حوادث المرور",
-          diff: true,
-          alias: "تُكتب باسم «حوادث المرور المسجلة (الإجمالي السنوي)» وليس «حوادث الطرق».",
-          siteQ: "حوادث المرور", smartQ: "تقرير حوادث المرور المسجلة العراق الجهاز المركزي للاحصاء",
-          wb: { q: "Iraq road traffic accidents" }
-        }
-      },
-      {
-        id: 26,
-        students: "علي حسون - علي حسين",
-        title: "تحليل العلاقة الاقتصادية بين الإيرادات الضريبية والإيرادات العامة في العراق",
-        x: {
-          name: "الإيرادات الضريبية", src: S.MOF,
-          path: "وزارة المالية ← الحسابات الفعلية للإيرادات (الضرائب)",
-          diff: true,
-          alias: "في جدول المالية العامة قد تُقسم إلى: «الضرائب على الدخول والثروات» + «الضرائب السلعية والكمارك»، فتجمعهما لاستخراج «إجمالي الإيرادات الضريبية».",
-          siteQ: "الضرائب", smartQ: "الإيرادات الضريبية العراق وزارة المالية",
-          wb: { code: "GC.TAX.TOTL.CN", note: "الإيرادات الضريبية بالدينار (قد توجد سنوات ناقصة)." }
-        },
-        y: {
-          name: "الإيرادات العامة", src: S.CBI,
-          path: "cbiraq.org ← المالية العامة ← الإيرادات العامة",
-          diff: false,
-          alias: "«إجمالي الإيرادات العامة الفعلية (نفطية + غير نفطية)».",
-          siteQ: "النشرة الإحصائية السنوية", smartQ: "الإيرادات العامة الفعلية العراق البنك المركزي",
-          wb: { code: "GC.REV.XGRT.CN", note: "الإيرادات العامة بالدينار (قد توجد سنوات ناقصة)." }
-        }
-      },
-      {
-        id: 27,
-        students: "فرحان عواد - مشعل ناصر",
-        title: "تحليل العلاقة الاقتصادية بين النفقات العامة ومعدل النمو الاقتصادي",
-        x: {
-          name: "النفقات العامة", src: S.CBI,
-          path: "cbiraq.org ← المالية العامة (أو وزارة المالية)",
-          diff: false,
-          alias: "«إجمالي النفقات العامة الفعلية».",
-          siteQ: "النشرة الإحصائية السنوية", smartQ: "النفقات العامة العراق البنك المركزي العراقي",
-          wb: { code: "GC.XPN.TOTL.CN" }
-        },
-        y: {
-          name: "معدل النمو الاقتصادي", src: S.COSIT,
-          path: "الباب الرابع عشر: الحسابات القومية",
-          diff: true,
-          alias: "«معدل النمو السنوي للناتج المحلي الإجمالي (%)» — وإذا لم يوجد جاهزاً يُحسب من تغير الناتج بين كل سنتين.",
-          siteQ: "الناتج المحلي الاجمالي", smartQ: "معدل نمو الناتج المحلي الإجمالي العراق cosit",
-          wb: { code: "NY.GDP.MKTP.KD.ZG" }
-        }
-      },
-      {
-        id: 28,
-        students: "عماد داود - وسام حسنين",
-        title: "تحليل العلاقة الاقتصادية بين الإيرادات العامة والعجز المالي",
-        x: {
-          name: "الإيرادات العامة", src: S.CBI,
-          path: "cbiraq.org ← المالية العامة ← الإيرادات العامة",
-          diff: false,
-          alias: "«إجمالي الإيرادات العامة الفعلية».",
-          siteQ: "النشرة الإحصائية السنوية", smartQ: "الإيرادات العامة العراق البنك المركزي وزارة المالية",
-          wb: { code: "GC.REV.XGRT.CN" }
-        },
-        y: {
-          name: "العجز المالي", src: S.MOF,
-          path: "وزارة المالية ← الموازنة المفتوحة (أو جدول المالية العامة في cbiraq.org)",
-          diff: true,
-          alias: "يُكتب بآخر صف في الجدول باسم «الفائض (+) أو العجز (-) الفعلي» (أو يُحسب: الإيرادات الفعلية − النفقات الفعلية).",
-          siteQ: "الموازنة المفتوحة", smartQ: "الفائض العجز الفعلي الموازنة العراق البنك المركزي",
-          wb: { code: "GC.NLD.TOTL.CN", note: "يظهر باسم «صافي الإقراض (+) / صافي الاقتراض (-)» بالدينار." }
-        }
-      },
-      {
-        id: 29,
-        students: "كرار كمال - غدير رسول",
-        title: "تحليل العلاقة الاقتصادية بين العجز المالي والناتج المحلي الإجمالي",
-        x: {
-          name: "العجز المالي", src: S.CBI,
-          path: "cbiraq.org ← المالية العامة (ومطابقتها مع وزارة المالية)",
-          diff: true,
-          alias: "يُكتب بآخر صف في جدول الموازنة العامة باسم «الفائض (+) أو العجز (-) الفعلي» (السالب/بين قوسين يعني عجز، والموجب فائض).",
-          siteQ: "النشرة الإحصائية السنوية", smartQ: "الفائض العجز الفعلي العراق البنك المركزي العراقي",
-          wb: { code: "GC.NLD.TOTL.CN", note: "يظهر باسم «صافي الإقراض/الاقتراض» (الأدق للعراق مطابقته مع CBI/MOF)." }
-        },
-        y: {
-          name: "الناتج المحلي الإجمالي", src: S.COSIT,
-          path: "الباب الرابع عشر: الحسابات القومية (أو cbiraq.org)",
-          diff: false,
-          alias: "«الناتج المحلي الإجمالي بالأسعار الجارية (متضمن النفط)» — تأكد أنه بنفس وحدة القياس (مليار أو تريليون دينار).",
-          siteQ: "الناتج المحلي الاجمالي", smartQ: "الناتج المحلي الإجمالي العراق الجهاز المركزي للاحصاء",
-          wb: { code: "NY.GDP.MKTP.CN" }
-        }
-      },
-      {
-        id: 30,
-        students: "كرار حسن - مصطفى صالح",
-        title: "تحليل العلاقة الاقتصادية بين الودائع الجارية وعرض النقد",
-        x: {
-          name: "الودائع الجارية", src: S.CBI,
-          path: "cbiraq.org ← الإحصاءات النقدية ← عرض النقد / المصارف",
-          diff: true,
-          alias: "تظهر باسم «الودائع الجارية» أو «الودائع تحت الطلب» (ضمن مكونات عرض النقد M1).",
-          siteQ: "الودائع الجارية", smartQ: "الودائع الجارية عرض النقد العراق البنك المركزي",
-          wb: { q: "Iraq demand deposits" }
-        },
-        y: {
-          name: "عرض النقد", src: S.CBI,
-          path: "cbiraq.org ← الإحصاءات النقدية ← عرض النقد",
-          diff: false,
-          alias: "«عرض النقد بمعناه الضيق (M1)» أو «بمعناه الواسع (M2)».",
-          siteQ: "عرض النقد", smartQ: "عرض النقد العراق البنك المركزي العراقي",
-          wb: { code: "FM.LBL.BMNY.CN" }
-        }
-      },
-      {
-        id: 31,
-        students: "ليث علي - محمد صادق",
-        title: "تحليل العلاقة الاقتصادية بين اجمالي الانفاق العام والانفاق على الصحة",
-        x: {
-          name: "إجمالي الإنفاق العام", src: S.CBI,
-          path: "cbiraq.org ← المالية العامة (أو وزارة المالية)",
-          diff: true,
-          alias: "يُكتب باسم «إجمالي النفقات العامة الفعلية».",
-          siteQ: "النشرة الإحصائية السنوية", smartQ: "إجمالي النفقات العامة العراق البنك المركزي",
-          wb: { code: "GC.XPN.TOTL.CN" }
-        },
-        y: {
-          name: "الإنفاق على الصحة", src: S.MOF,
-          path: "وزارة المالية ← الموازنة الاتحادية (أو التقرير السنوي لوزارة الصحة)",
-          diff: true,
-          alias: "لا يوجد صف باسم «الإنفاق على الصحة»؛ ابحث في جداول الموازنة العامة عن «تخصيصات / نفقات وزارة الصحة والبيئة».",
-          siteQ: "الصحة", smartQ: "موازنة نفقات وزارة الصحة العراق وزارة المالية",
-          wb: { code: "SH.XPD.GHED.GD.ZS", note: "الإنفاق الحكومي على الصحة (% من الناتج المحلي) — مكتمل زمنياً." }
-        }
-      },
-      {
-        id: 32,
-        students: "محمد صبري - محمد علي ياسر",
-        title: "تحليل العلاقة الاقتصادية بين النفقات الاستثمارية والدين العام",
-        x: {
-          name: "النفقات الاستثمارية", src: S.MOF,
-          path: "وزارة المالية ← دائرة المحاسبة (أو cbiraq.org)",
-          diff: false,
-          alias: "«النفقات الاستثمارية الفعلية» (أو الرأسمالية).",
-          siteQ: "الاستثمارية", smartQ: "النفقات الاستثمارية العراق وزارة المالية",
-          wb: { q: "Iraq capital investment expenditure" }
-        },
-        y: {
-          name: "الدين العام", src: S.CBI,
-          path: "cbiraq.org / النشرة الإحصائية السنوية في cbi.iq",
-          diff: true,
-          alias: "يُجمع من «الدين العام الداخلي + الدين العام الخارجي» بعد توحيد العملة.",
-          siteQ: "الدين العام", smartQ: "الدين العام العراق البنك المركزي العراقي",
-          wb: { code: "DT.DOD.DECT.CD", note: "الدين الخارجي فقط بالدولار — الإجمالي الكامل من CBI." }
-        }
-      },
-      {
-        id: 33,
-        students: "محمد هادي - مقتدى محمد",
-        title: "تحليل العلاقة الاقتصادية بين الإنفاق الحكومي على التعليم ومعدل الالتحاق بالتعليم",
-        x: {
-          name: "الإنفاق الحكومي على التعليم", src: S.MOF,
-          path: "وزارة المالية ← جداول الموازنة والحسابات الفعلية",
-          diff: true,
-          alias: "لا يوجد صف واحد جاهز؛ يُجمع من الموازنة: «نفقات وزارة التربية + نفقات وزارة التعليم العالي والبحث العلمي».",
-          siteQ: "التربية", smartQ: "نفقات وزارة التربية والتعليم العالي العراق وزارة المالية",
-          wb: { code: "SE.XPD.TOTL.GD.ZS", note: "بيانات العراق ناقصة لعدة سنوات في البنك الدولي." }
-        },
-        y: {
-          name: "معدل الالتحاق بالتعليم", src: S.COSIT,
-          path: "الباب التاسع: إحصاءات التعليم ← مؤشرات التعليم",
-          diff: true,
-          alias: "يظهر باسم «نسبة الالتحاق الصافية / الإجمالية (%)» — مقسمة حسب المرحلة (ابتدائي، ثانوي، جامعي)، فاختر مرحلة واحدة وثبتها.",
-          siteQ: "التعليم", smartQ: "نسبة الالتحاق بالتعليم العراق الجهاز المركزي للاحصاء",
-          wb: { code: "SE.SEC.ENRR", note: "معدل الالتحاق بالتعليم الثانوي (%) — قد توجد سنوات ناقصة." }
-        }
-      },
-      {
-        id: 34,
-        students: "مصطفى جاسب - مصطفى حازم",
-        title: "تحليل العلاقة الاقتصادية بين الإنفاق الحكومي ومعدل البطالة",
-        x: {
-          name: "الإنفاق الحكومي", src: S.CBI,
-          path: "cbiraq.org ← المالية العامة (أو وزارة المالية)",
-          diff: true,
-          alias: "يُكتب باسم «إجمالي النفقات العامة الفعلية».",
-          siteQ: "النشرة الإحصائية السنوية", smartQ: "النفقات العامة الفعلية العراق البنك المركزي",
-          wb: { code: "GC.XPN.TOTL.CN" }
-        },
-        y: {
-          name: "معدل البطالة", src: S.COSIT,
-          path: "الباب الثاني: السكان والقوى العاملة (وتقارير وزارة التخطيط)",
-          diff: false,
-          alias: "«معدل البطالة للسكان (15 سنة فأكثر) (%)».",
-          siteQ: "البطالة", smartQ: "معدل البطالة العراق الجهاز المركزي للاحصاء",
-          wb: { code: "SL.UEM.TOTL.ZS" }
-        }
-      },
-      {
-        id: 35,
-        students: "مصطفى رحمان - مقتدى محمد",
-        title: "تحليل العلاقة الاقتصادية بين الإنفاق الصحي وعدد المستشفيات الحكومية",
-        x: {
-          name: "الإنفاق الصحي", src: S.MOF,
-          path: "وزارة المالية ← الموازنة العامة (أو التقرير الإحصائي لوزارة الصحة)",
-          diff: true,
-          alias: "لا يُكتب «الإنفاق الصحي»؛ ابحث في جداول الموازنة عن «تخصيصات / نفقات وزارة الصحة».",
-          siteQ: "الصحة", smartQ: "نفقات وزارة الصحة العراق وزارة المالية",
-          wb: { code: "SH.XPD.GHED.GD.ZS", note: "الإنفاق الحكومي على الصحة (% من الناتج المحلي)." }
-        },
-        y: {
-          name: "عدد المستشفيات الحكومية", src: S.COSIT,
-          path: "الباب العاشر: الإحصاءات الصحية والحياتية ← المستشفيات",
-          diff: true,
-          alias: "«المستشفيات الحكومية (العامة + المتخصصة)» — انتبه لاستبعاد المستشفيات الأهلية من المجموع.",
-          siteQ: "المستشفيات", smartQ: "عدد المستشفيات الحكومية العراق الجهاز المركزي للاحصاء",
-          wb: { q: "Iraq public hospitals count", note: "البنك الدولي ينشر عدد الأسرّة فقط وليس عدد المستشفيات — COSIT هو المصدر." }
-        }
-      },
-      {
-        id: 36,
-        students: "ملاك وقاص - ملاك وليد",
-        title: "تحليل العلاقة الاقتصادية بين تكوين رأس المال الثابت الحكومي والناتج المحلي الإجمالي في العراق",
-        x: {
-          name: "تكوين رأس المال الثابت الحكومي", src: S.COSIT,
-          path: "الباب الرابع عشر: الحسابات القومية ← تكوين رأس المال الثابت",
-          diff: true,
-          alias: "لا يكتبون كلمة «الحكومي» بل يكتبونه باسم «تكوين رأس المال الثابت الإجمالي — القطاع العام» (بالأسعار الجارية).",
-          siteQ: "راس المال الثابت", smartQ: "تكوين رأس المال الثابت القطاع العام العراق cosit",
-          wb: { code: "NE.GDI.FTOT.CN", note: "يعرض «الإجمالي» (عام + خاص)؛ لتفصيل «الحكومي فقط» اعتمد COSIT." }
-        },
-        y: {
-          name: "الناتج المحلي الإجمالي", src: S.COSIT,
-          path: "الباب الرابع عشر: الحسابات القومية ← الناتج المحلي الإجمالي",
-          diff: false,
-          alias: "«الناتج المحلي الإجمالي بالأسعار الجارية».",
-          siteQ: "الناتج المحلي الاجمالي", smartQ: "الناتج المحلي الإجمالي العراق الجهاز المركزي للاحصاء",
-          wb: { code: "NY.GDP.MKTP.CN" }
-        }
-      },
-      {
-        id: 37,
-        students: "منتظر علاء",
-        title: "تحليل العلاقة الاقتصادية بين عدد السكان واعداد المستشفيات الحكومية",
-        x: {
-          name: "عدد السكان", src: S.COSIT,
-          path: "الباب الثاني: تقديرات السكان السنوية",
-          diff: true,
-          alias: "«تقديرات السكان لمنتصف السنة (الإجمالي)».",
-          siteQ: "تقديرات السكان", smartQ: "تقديرات السكان العراق الجهاز المركزي للاحصاء",
-          wb: { code: "SP.POP.TOTL" }
-        },
-        y: {
-          name: "أعداد المستشفيات الحكومية", src: S.COSIT,
-          path: "الباب العاشر: الإحصاءات الصحية والحياتية ← المستشفيات",
-          diff: true,
-          alias: "«المستشفيات الحكومية (العامة + المتخصصة)» — بدون المستشفيات الأهلية.",
-          siteQ: "المستشفيات", smartQ: "أعداد المستشفيات الحكومية العراق الجهاز المركزي للاحصاء",
-          wb: { q: "Iraq government hospitals" }
-        }
-      }
-    ];
+  <div id="reviewList"></div>
+</section>
 
-    const grid = document.getElementById("reportsGrid");
-    const searchInput = document.getElementById("searchInput");
-    const resultCount = document.getElementById("resultCount");
-    const filterButtons = document.querySelectorAll(".filter-btn");
-    const copyCiteBtn = document.getElementById("copyCiteBtn");
-    let currentFilter = "all";
+<!-- ==================== QUESTION MAP MODAL ==================== -->
+<div class="modal-backdrop hidden" id="mapModal">
+  <div class="modal-sheet">
+    <div class="modal-head">
+      <h3 class="modal-title" id="mapModalTitle">خريطة الأسئلة</h3>
+      <button type="button" class="icon-btn" id="btnCloseMap">✕</button>
+    </div>
 
-    copyCiteBtn.addEventListener("click", () => {
-      const text = "المصدر: من إعداد الطالب بالاعتماد على بيانات (اسم الجهة الرسمية)، للسنوات (2015–2020).";
-      navigator.clipboard.writeText(text).then(() => {
-        copyCiteBtn.textContent = "تم النسخ ✓";
-        setTimeout(() => (copyCiteBtn.textContent = "نسخ القالب 📋"), 1800);
-      });
-    });
+    <div class="map-legend">
+      <span class="leg-item"><span class="dot" style="background:var(--green);"></span> صحيح</span>
+      <span class="leg-item"><span class="dot" style="background:var(--red);"></span> خطأ</span>
+      <span class="leg-item"><span class="dot" style="background:var(--primary);"></span> مُجاب</span>
+      <span class="leg-item"><span class="dot" style="background:var(--amber);"></span> محفوظ ★</span>
+    </div>
 
-    function buildSiteSearchUrl(domain, query) {
-      return `https://www.google.com/search?q=${encodeURIComponent(`site:${domain} ${query}`)}`;
+    <div class="map-grid" id="mapGrid"></div>
+
+    <div class="modal-foot">
+      <button type="button" class="nav-btn" id="btnCloseMap2">متابعة الحل</button>
+      <button type="button" class="nav-btn finish" id="btnFinishEarly">إنهاء وعرض النتيجة ✓</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const MASTER_QUESTIONS = [{"id": 1, "lec": 7, "topic": "م7: أقسام الكلام والأفعال", "q": "ينقسم الكلام في اللغة العربية إلى ثلاثة أنواع رئيسة لا يخلو منها، فما هي؟", "opts": ["الاسم، والصفة، والحرف", "الاسم، والفعل، والحرف", "الفعل، والضمير، والحرف", "الاسم، والفعل، والمصدر"], "ans": 1, "exp": "الكلام في اللغة العربية لا يخلو من ثلاثة أنواع هي الاسم والفعل والحرف.", "ref": "المحاضرة السابعة، ص 1 – أقسام الكلام"}, {"id": 2, "lec": 7, "topic": "م7: أقسام الكلام والأفعال", "q": "«كلمة دلّت على معنى في نفسها ولم تقترن بزمن»، هذا التعريف يخص أي قسم من أقسام الكلام؟", "opts": ["الاسم", "الفعل", "الحرف", "المصدر المؤول"], "ans": 0, "exp": "الاسم هو ما دلّ على معنى في نفسه دون اقتران بزمن، بخلاف الفعل المقترن بزمن.", "ref": "المحاضرة السابعة، ص 1 – أولاً: الاسم"}, {"id": 3, "lec": 7, "topic": "م7: أقسام الكلام والأفعال", "q": "إحدى علامات الاسم تختص بدخولها على الأسماء فقط مثل (السماء، الراية، المجد)، فما هي؟", "opts": ["التنوين", "الإسناد", "(ال) التعريف", "تاء التأنيث"], "ans": 2, "exp": "(ال) التعريف مختصة بالدخول على الأسماء فقط لتمييزها.", "ref": "المحاضرة السابعة، ص 1 – علامات الاسم"}, {"id": 4, "lec": 7, "topic": "م7: أقسام الكلام والأفعال", "q": "تُعد علامة الجر من علامات الاسم، ولا يكون الجر — وفقاً لما ورد في المنهج — إلا بـ:", "opts": ["الإضافة فقط", "دخول (ال) التعريف", "أداة النداء (يا)", "حروف معينة تسمى حروف الجر"], "ans": 3, "exp": "الجر لا يكون إلا بحروف الجر مثل (من، إلى، على، في، الباء، اللام)، وأي كلمة تقبلها هي اسم.", "ref": "المحاضرة السابعة، ص 1 – علامات الاسم"}, {"id": 5, "lec": 7, "topic": "م7: أقسام الكلام والأفعال", "q": "في قولنا (يا محمد، يا عبد الله)، استُدلّ على اسمية الكلمتين بعلامة من علامات الاسم هي:", "opts": ["الجر", "النداء باستخدام أداة النداء (يا)", "(ال) التعريف", "الإضافة إلى الضمير"], "ans": 1, "exp": "النداء من علامات الاسم ويكون بوضع أداة النداء (يا) قبل الاسم المراد مناداته.", "ref": "المحاضرة السابعة، ص 1 – علامات الاسم"}, {"id": 6, "lec": 7, "topic": "م7: أقسام الكلام والأفعال", "q": "يُعرّف الفعل في اللغة العربية بأنه:", "opts": ["لفظ يدل على معنى في نفسه مقترناً بزمن", "لفظ يدل على معنى في نفسه غير مقترن بزمن", "لفظ لا يظهر معناه إلا مع غيره", "لفظ يدل على طلب يصدر من المتكلم فقط"], "ans": 0, "exp": "الفارق الأساسي بين الفعل والاسم هو اقتران الفعل بالزمن.", "ref": "المحاضرة السابعة، ص 1 – ثانياً: الأفعال"}, {"id": 7, "lec": 7, "topic": "م7: أقسام الكلام والأفعال", "q": "يدل الفعل الماضي على حدث وقع قبل زمن التكلم، وتتمثل علامته الأساس التي يُعرف بها في:", "opts": ["قبوله السين وسوف", "قبوله ياء المخاطبة", "اتصاله بتاء الفاعل أو تاء التأنيث الساكنة", "قبوله حروف الجزم"], "ans": 2, "exp": "العلامة الأساس للفعل الماضي اتصاله بتاء الفاعل أو تاء التأنيث الساكنة مثل (ذهبتُ، ذهبتْ).", "ref": "المحاضرة السابعة، ص 1 – علامات الأفعال"}, {"id": 8, "lec": 7, "topic": "م7: أقسام الكلام والأفعال", "q": "الفعل الذي يدل على حدث يقع في زمن التكلم أو بعده، ومن علاماته قبوله (السين، وسوف) هو:", "opts": ["الفعل الماضي", "فعل الأمر", "الفعل الناقص", "الفعل المضارع"], "ans": 3, "exp": "المضارع يدل على الحال أو الاستقبال وعلامته قبول (السين) و(سوف) مثل (سأدرس، سوف أدرس).", "ref": "المحاضرة السابعة، ص 1 – علامات الأفعال"}, {"id": 9, "lec": 7, "topic": "م7: أقسام الكلام والأفعال", "q": "الحرفان (السين، وسوف) اللذان يدخلان على الفعل المضارع هما حرفان يدلان على:", "opts": ["التوكيد", "الاستقبال", "النفي", "الطلب"], "ans": 1, "exp": "نصّ المنهج على أن (السين، وسوف) حرفان يدلان على الاستقبال.", "ref": "المحاضرة السابعة، ص 1 – علامات الأفعال"}, {"id": 10, "lec": 7, "topic": "م7: أقسام الكلام والأفعال", "q": "يدل فعل الأمر على طلب يصدر من المتكلم، ومن علاماته المميزة له عن غيره:", "opts": ["دلالته على الطلب وقبوله ياء المخاطبة", "دلالته على الطلب وقبوله تاء التأنيث الساكنة", "قبوله السين وسوف ودلالته على الطلب", "اتصاله بتاء الفاعل ودلالته على الطلب"], "ans": 0, "exp": "يُعرف فعل الأمر بدلالته على الطلب وقبوله ياء المخاطبة مثل (اكتب – اكتبي، انهض – انهضي).", "ref": "المحاضرة السابعة، ص 1 – علامات الأفعال"}, {"id": 11, "lec": 7, "topic": "م7: أقسام الكلام والأفعال", "q": "ما هو حكم الفعل الماضي من حيث البناء والإعراب؟", "opts": ["معرب دائماً", "معرب إلا إذا اتصلت به نون النسوة", "مبني دائماً", "مبني على السكون في جميع أحواله"], "ans": 2, "exp": "الفعل الماضي مبني دائماً وله ثلاث حالات بناء (الفتح، السكون، الضم).", "ref": "المحاضرة السابعة، ص 1 – بناء الفعل الماضي"}, {"id": 12, "lec": 7, "topic": "م7: أقسام الكلام والأفعال", "q": "في جملة (غادرَ المديرُ الاجتماعَ)، ما علامة بناء الفعل (غادر) وما سببها؟", "opts": ["السكون؛ لأنه صحيح الآخر", "الضم؛ لوقوع الفاعل بعده", "الفتح؛ لاتصاله بألف الاثنين", "الفتح؛ لأنه لم يتصل به شيء"], "ans": 3, "exp": "يُبنى الفعل الماضي على الفتح إذا لم يتصل به شيء.", "ref": "المحاضرة السابعة، ص 1 – بناء الفعل الماضي"}, {"id": 13, "lec": 7, "topic": "م7: أقسام الكلام والأفعال", "q": "في قولنا (غادرتِ المريضةُ المستشفى)، يُبنى الفعل الماضي (غادرتْ) على:", "opts": ["الفتح؛ لاتصاله بتاء التأنيث الساكنة", "السكون؛ لاتصاله بتاء الفاعل", "الفتح؛ لأنه لم يتصل به شيء", "الكسر؛ لالتقاء الساكنين"], "ans": 0, "exp": "تاء التأنيث الساكنة تبقي الفعل الماضي مبنياً على الفتح، بخلاف تاء الفاعل المتحركة.", "ref": "المحاضرة السابعة، ص 1 – بناء الفعل الماضي"}, {"id": 14, "lec": 7, "topic": "م7: أقسام الكلام والأفعال", "q": "في جملة (الرجلان غادرا منذ ساعة)، علامة بناء الفعل الماضي (غادرا) هي:", "opts": ["حذف النون؛ لاتصاله بألف الاثنين", "الفتح؛ لاتصاله بضمير ألف الاثنين", "السكون؛ لاتصاله بضمير رفع", "الضم؛ لدلالته على التثنية"], "ans": 1, "exp": "من حالات بناء الماضي على الفتح اتصاله بضمير (ألف الاثنين).", "ref": "المحاضرة السابعة، ص 1 – بناء الفعل الماضي"}, {"id": 15, "lec": 7, "topic": "م7: أقسام الكلام والأفعال", "q": "يُبنى الفعل الماضي على السكون إذا اتصل بضمائر الرفع المتحركة، وهي:", "opts": ["ألف الاثنين، واو الجماعة، ياء المخاطبة", "تاء التأنيث الساكنة، نا المتكلمين، واو الجماعة", "تاء الفاعل، (نا) المتكلمين، نون النسوة", "تاء الفاعل، ألف الاثنين، نون النسوة"], "ans": 2, "exp": "ضمائر الرفع المتحركة التي يُبنى معها الماضي على السكون هي هذه الضمائر الثلاثة تحديداً.", "ref": "المحاضرة السابعة، ص 1 – بناء الفعل الماضي"}, {"id": 16, "lec": 7, "topic": "م7: أقسام الكلام والأفعال", "q": "في جملة (هنّ قرأنَ الدرسَ)، علامة بناء الفعل الماضي (قرأنَ) هي:", "opts": ["الفتح؛ لاتصاله بنون النسوة", "الضم؛ لدلالته على جمع الإناث", "حذف النون؛ لأنه من الأفعال الخمسة", "السكون؛ لاتصاله بنون النسوة"], "ans": 3, "exp": "نون النسوة من ضمائر الرفع المتحركة التي يُبنى معها الفعل الماضي على السكون.", "ref": "المحاضرة السابعة، ص 1–2 – بناء الفعل الماضي"}, {"id": 17, "lec": 7, "topic": "م7: أقسام الكلام والأفعال", "q": "في قولنا (الموظفون غادروا المكان)، ما علامة بناء الفعل الماضي (غادروا)؟", "opts": ["الضم؛ لاتصاله بواو الجماعة", "حذف النون؛ لاتصاله بواو الجماعة", "الفتح؛ لاتصاله بضمير رفع", "السكون؛ لاتصاله بواو الجماعة"], "ans": 0, "exp": "يُبنى الفعل الماضي على الضم في حالة واحدة وهي اتصاله بضمير (واو الجماعة).", "ref": "المحاضرة السابعة، ص 2 – بناء الفعل الماضي"}, {"id": 18, "lec": 7, "topic": "م7: أقسام الكلام والأفعال", "q": "ما هو وصف الفعل المضارع وحركات الإعراب التي تظهر على آخره؟", "opts": ["فعل مبني تظهر عليه (الفتح، السكون، الضم)", "فعل معرب تظهر على آخره حركات الإعراب (الضمة، والفتحة، والسكون)", "فعل معرب تظهر على آخره (الضمة، والفتحة، والكسرة)", "فعل مبني دائماً لا تتغير حركة آخره"], "ans": 1, "exp": "الفعل المضارع معرب وتظهر عليه الضمة رفعاً، والفتحة نصباً، والسكون جزماً.", "ref": "المحاضرة السابعة، ص 2 – إعراب الفعل المضارع"}, {"id": 19, "lec": 7, "topic": "م7: أقسام الكلام والأفعال", "q": "متى يكون الفعل المضارع مرفوعاً بالضمة الظاهرة على آخره؟", "opts": ["إذا سبقه حرف جزم وكان صحيح الآخر", "إذا لم يسبقه ناصب أو جازم وكان معتل الآخر", "إذا لم يسبقه حرف نصب أو جزم وكان آخر الفعل صحيحاً", "إذا سبقه حرف من أحرف النصب"], "ans": 2, "exp": "يُرفع المضارع عند تجرده من الناصب والجازم، وتكون الضمة ظاهرة إذا كان صحيح الآخر.", "ref": "المحاضرة السابعة، ص 2 – رفع الفعل المضارع"}, {"id": 20, "lec": 7, "topic": "م7: أقسام الكلام والأفعال", "q": "في قولنا (الحق يعلو ولا يُعلى عليه) و(المؤمن يخشى الله)، ما علامة رفع الفعلين (يعلو) و(يخشى)؟", "opts": ["الضمة الظاهرة", "ثبوت النون", "السكون المقدر", "الضمة المقدرة"], "ans": 3, "exp": "الفعل المضارع إذا كان آخره حرفاً معتلاً بالواو أو الياء أو الألف يُرفع بالضمة المقدرة.", "ref": "المحاضرة السابعة، ص 2 – رفع الفعل المضارع"}, {"id": 21, "lec": 7, "topic": "م7: أقسام الكلام والأفعال", "q": "حروف العلة في اللغة العربية هي (الواو، والياء، والألف)، وتُجمع في كلمة واحدة هي:", "opts": ["أوي", "أنيت", "سألتمونيها", "أبغ"], "ans": 0, "exp": "ذُكر في فائدة المنهج أن حروف العلة الثلاثة تُجمع في كلمة (أوي).", "ref": "المحاضرة السابعة، ص 2 – فائدة حروف العلة"}, {"id": 22, "lec": 7, "topic": "م7: أقسام الكلام والأفعال", "q": "في الأمثلة: (أريد أن أدرسَ)، (لن أنصرَ الظالم)، (أجتهد كي أنجحَ)، علامة نصب الأفعال المضارعة المسبوقة بـ (أن، لن، كي) هي:", "opts": ["الفتحة المقدرة", "حذف النون", "الفتحة الظاهرة على آخرها", "السكون"], "ans": 2, "exp": "يُنصب الفعل المضارع إذا سبقه حرف نصب وعلامة نصبه في هذه الأمثلة الفتحة الظاهرة.", "ref": "المحاضرة السابعة، ص 2 – نصب الفعل المضارع"}, {"id": 23, "lec": 7, "topic": "م7: أقسام الكلام والأفعال", "q": "أي مجموعة من الأحرف التالية تمثل أحرف الجزم التي تجزم الفعل المضارع بحسب ما ورد في المنهج؟", "opts": ["أن، لن، كي", "لا الناهية، لم، لام الأمر", "من، إلى، على", "السين، سوف، يا"], "ans": 1, "exp": "حدّد المنهج أحرف الجزم بـ (لا الناهية، لم، لام الأمر).", "ref": "المحاضرة السابعة، ص 2 – جزم الفعل المضارع"}, {"id": 24, "lec": 7, "topic": "م7: أقسام الكلام والأفعال", "q": "في قولنا (لا تعملْ السوء)، (لنقُمْ بالعمل الصالح)، (لم نهملْ واجبنا)، علامة جزم الأفعال المضارعة هنا هي:", "opts": ["حذف حرف العلة", "حذف النون", "الفتحة الظاهرة", "السكون؛ لأنها أفعال صحيحة الآخر"], "ans": 3, "exp": "علامة جزم الفعل المضارع السكون إذا كان صحيح الآخر.", "ref": "المحاضرة السابعة، ص 2 – جزم الفعل المضارع"}, {"id": 25, "lec": 7, "topic": "م7: أقسام الكلام والأفعال", "q": "في جملتي (لا تسعَ في السوء) و(لنسقِ الزرع)، ما علامة جزم الفعلين (تسعَ) و(نسقِ)؟", "opts": ["حذف حرف العلة؛ لأنهما معتلان", "الفتحة والكسرة الظاهرتان", "السكون المقدر", "حذف النون"], "ans": 0, "exp": "الفعل المضارع المعتل الآخر يُجزم بحذف حرف العلة.", "ref": "المحاضرة السابعة، ص 2 – جزم الفعل المضارع"}, {"id": 26, "lec": 7, "topic": "م7: أقسام الكلام والأفعال", "q": "فعل الأمر مبني دائماً، وفي قولنا (قُلِ الحقّ) يُبنى فعل الأمر (قُلْ) على:", "opts": ["حذف حرف العلة", "الكسر", "السكون؛ لأنه لم يتصل به شيء", "الفتح"], "ans": 2, "exp": "الحالة الأولى لبناء فعل الأمر هي السكون إذا لم يتصل به شيء، ومثاله (قُل الحق).", "ref": "المحاضرة السابعة، ص 2 – بناء فعل الأمر"}, {"id": 27, "lec": 7, "topic": "م7: أقسام الكلام والأفعال", "q": "في قولنا (اسعَ في طلب رزقك)، ما علامة بناء فعل الأمر (اسعَ)؟", "opts": ["الفتح", "حذف حرف العلة", "السكون", "حذف النون"], "ans": 1, "exp": "يُبنى فعل الأمر على حذف حرف العلة إذا كان معتل الآخر.", "ref": "المحاضرة السابعة، ص 2 – بناء فعل الأمر"}, {"id": 28, "lec": 7, "topic": "م7: أقسام الكلام والأفعال", "q": "في الأمثلة (انصروا الضعفاء)، (انصرا المظلومين)، (ادرسي بجد)، يُبنى فعل الأمر على حذف النون لاتصاله على التوالي بـ:", "opts": ["واو الجماعة، وتاء الفاعل، ونون النسوة", "ضمائر الرفع المتحركة", "تاء التأنيث، وألف الاثنين، وياء المتكلم", "واو الجماعة، أو ألف الاثنين، أو ياء المخاطبة"], "ans": 3, "exp": "يُبنى فعل الأمر على حذف النون إذا اتصل بآخره أحد هذه الضمائر الثلاثة.", "ref": "المحاضرة السابعة، ص 2 – بناء فعل الأمر"}, {"id": 29, "lec": 8, "topic": "م8: الألف واللام الشمسية والقمرية", "q": "متى تُكتب الألف ممدودة (قائمة) في الكلمة الثلاثية؟", "opts": ["إذا كان أصلها واواً", "إذا كان أصلها ياءً", "إذا كانت الكلمة اسماً فقط", "إذا لم تسبقها ياء"], "ans": 0, "exp": "القاعدة العامة في الكلمات الثلاثية أن الألف المنقلبة عن واو تُكتب قائمة (ممدودة).", "ref": "المحاضرة الثامنة، ص 2 – الألف الممدودة والمقصورة"}, {"id": 30, "lec": 8, "topic": "م8: الألف واللام الشمسية والقمرية", "q": "تُكتب الألف مقصورة (بصورة الياء) في الكلمة الثلاثية إذا كان أصلها:", "opts": ["واواً", "همزة", "ياءً", "ألفاً زائدة"], "ans": 2, "exp": "تُكتب الألف مقصورة على صورة الياء في الكلمة الثلاثية إذا كان أصلها ياءً.", "ref": "المحاضرة الثامنة، ص 2 – الألف الممدودة والمقصورة"}, {"id": 31, "lec": 8, "topic": "م8: الألف واللام الشمسية والقمرية", "q": "كُتبت الأفعال الثلاثية (عدا، سما، دعا) بألف ممدودة (قائمة) لأن أصل ألفها:", "opts": ["ياء؛ بدليل (يعدي، يسمي، يدعي)", "واو؛ بدليل مضارعها (يعدو، يسمو، يدعو)", "واو؛ لأنها زادت عن ثلاثة أحرف", "ألف أصلية غير منقلبة"], "ans": 1, "exp": "الألف الثلاثية المنقلبة عن واو تُكتب قائمة، ومضارع هذه الأفعال يثبت واوية أصلها.", "ref": "المحاضرة الثامنة، ص 2–3 – في الأفعال"}, {"id": 32, "lec": 8, "topic": "م8: الألف واللام الشمسية والقمرية", "q": "لماذا كُتبت الألف مقصورة في الفعلين (سقى) و(مشى)؟", "opts": ["لأنهما زادا عن ثلاثة أحرف", "لأن أصل ألفهما واو", "لأنهما مسبوقان بياء", "لأن أصل ألفهما ياء (يسقي، يمشي)"], "ans": 3, "exp": "كل فعل ثلاثي أصل ألفه ياء تُكتب ألفه مقصورة بصورة الياء.", "ref": "المحاضرة الثامنة، ص 3 – في الأفعال"}, {"id": 33, "lec": 8, "topic": "م8: الألف واللام الشمسية والقمرية", "q": "لمعرفة أصل الألف (واو أو ياء) في الأفعال الثلاثية نلجأ إلى ثلاث طرق، هي:", "opts": ["إسناده إلى تاء الفاعل، أو إرجاع الماضي إلى المضارع، أو الرجوع إلى المصدر", "التثنية، أو رد الجمع إلى المفرد، أو جمع المفرد", "إدخال (ال) التعريف، أو إسناده إلى واو الجماعة، أو التصغير", "إسناده إلى نون النسوة، أو إدخال حرف الجزم، أو التثنية"], "ans": 0, "exp": "هذه هي الطرق الثلاث المحددة في المنهج لمعرفة أصل الألف في الأفعال.", "ref": "المحاضرة الثامنة، ص 3 – فائدة معرفة أصل الألف"}, {"id": 34, "lec": 8, "topic": "م8: الألف واللام الشمسية والقمرية", "q": "استُدلّ على أصل الألف في الفعلين (عفا – عفواً) و(رمى – رمياً) عن طريق:", "opts": ["إسناد الفعل إلى تاء الفاعل", "إرجاع الماضي إلى المضارع", "الرجوع إلى المصدر", "التثنية"], "ans": 2, "exp": "(عفواً) و(رمياً) هما مصدرا الفعلين، وبواسطتهما يتبين أصل الألف (واو في عفا، وياء في رمى).", "ref": "المحاضرة الثامنة، ص 3 – فائدة معرفة أصل الألف"}, {"id": 35, "lec": 8, "topic": "م8: الألف واللام الشمسية والقمرية", "q": "المثالان (نجا – نجوتُ) و(مشى – مشيتُ) يوضحان طريقة معرفة أصل الألف في الأفعال عن طريق:", "opts": ["إرجاع الماضي إلى المضارع", "إسناد الفعل إلى تاء الفاعل", "الرجوع إلى المصدر", "جمع المفرد"], "ans": 1, "exp": "عند إسناد (نجا) و(مشى) لتاء الفاعل ظهرت الواو في (نجوتُ) والياء في (مشيتُ).", "ref": "المحاضرة الثامنة، ص 3 – فائدة معرفة أصل الألف"}, {"id": 36, "lec": 8, "topic": "م8: الألف واللام الشمسية والقمرية", "q": "أي مما يلي يمثل الطرق الثلاث المعتمدة لمعرفة أصل الألف في الأسماء الثلاثية؟", "opts": ["المضارع، المصدر، تاء الفاعل", "النداء، الجر، (ال) التعريف", "التصغير، النسب، الإسناد", "التثنية، رد الجمع إلى المفرد، جمع المفرد"], "ans": 3, "exp": "حدد المنهج ثلاث طرق للأسماء هي التثنية ورد الجمع للمفرد وجمع المفرد.", "ref": "المحاضرة الثامنة، ص 3 – في الأسماء"}, {"id": 37, "lec": 8, "topic": "م8: الألف واللام الشمسية والقمرية", "q": "في المثالين (ذرا – ذُروة) و(قُرى – قرية)، تم الكشف عن أصل الألف في الاسمين عن طريق:", "opts": ["رد الجمع إلى المفرد", "التثنية", "جمع المفرد", "الرجوع إلى المصدر"], "ans": 0, "exp": "(ذرا) و(قرى) جمعان، وعند ردهما للمفرد ظهرت الواو في (ذروة) والياء في (قرية).", "ref": "المحاضرة الثامنة، ص 3 – في الأسماء"}, {"id": 38, "lec": 8, "topic": "م8: الألف واللام الشمسية والقمرية", "q": "في المثالين (عصا – عصوان) و(فتى – فتيان)، تم تمييز أصل الألف في الاسمين من خلال:", "opts": ["جمع المفرد", "التثنية", "رد الجمع إلى المفرد", "إرجاعهما إلى المضارع"], "ans": 1, "exp": "بتثنية (عصا) إلى (عصوان) و(فتى) إلى (فتيان) يتضح أن أصل الأولى واو وأصل الثانية ياء.", "ref": "المحاضرة الثامنة، ص 3 – في الأسماء"}, {"id": 39, "lec": 8, "topic": "م8: الألف واللام الشمسية والقمرية", "q": "أي مجموعة من الأسماء الثلاثية التالية كُتبت جميعها بألف ممدودة (قائمة) وفقاً لما ورد في المنهج؟", "opts": ["الأذى، المدى، الأسى، الندى، النوى", "القفا، العصا، الأذى، الصبا، الندى", "القفا، العصا، الصبا، السنا، الخُطا", "العصا، المدى، السنا، النوى، الأسى"], "ans": 2, "exp": "أورد المنهج هذه الأسماء الخمسة كأمثلة للألف الممدودة (القائمة) في الأسماء الثلاثية.", "ref": "المحاضرة الثامنة، ص 3 – في الأسماء"}, {"id": 40, "lec": 8, "topic": "م8: الألف واللام الشمسية والقمرية", "q": "أي مجموعة من الأسماء الثلاثية التالية كُتبت جميعها بألف مقصورة (على صورة الياء)؟", "opts": ["القفا، العصا، الصبا، السنا، الخطا", "دنيا، رزايا، خطايا، مستشفى، صغرى", "عصا، مها، ذرا، سنا، صبا", "الأذى، المدى، الأسى، الندى، النوى"], "ans": 3, "exp": "أورد المنهج هذه الكلمات الخمس كأمثلة للألف المقصورة في الأسماء الثلاثية.", "ref": "المحاضرة الثامنة، ص 3 – في الأسماء"}, {"id": 41, "lec": 8, "topic": "م8: الألف واللام الشمسية والقمرية", "q": "كيف تُكتب الألف في كل كلمة زاد عدد حروفها عن ثلاثة أحرف (مثل: أهدى، أعطى، استلقى، مستشفى، صغرى، عيسى) ما لم تسبقها ياء؟", "opts": ["ياءً مهملة (أي من غير نقاط)", "ألفاً ممدودة (قائمة) دائماً", "ياءً منقوطة بنقطتين", "حسب أصلها في المضارع فقط"], "ans": 0, "exp": "القاعدة الثانية تنص على كتابة الألف فيما زاد عن ثلاثة أحرف ياءً مهملة من غير نقاط.", "ref": "المحاضرة الثامنة، ص 3 – ما زاد عن ثلاثة أحرف"}, {"id": 42, "lec": 8, "topic": "م8: الألف واللام الشمسية والقمرية", "q": "لماذا كُتبت الألف ممدودة (قائمة) في الكلمات (أحيا، استحيا، دنيا، رزايا، خطايا) رغم أن عدد حروفها يزيد عن ثلاثة؟", "opts": ["لأن أصل ألفها واو", "لأنها أسماء أعجمية", "لأن الألف سبقتها ياء", "لأنها أفعال ماضية فقط"], "ans": 2, "exp": "وردت فائدة صريحة بأن الألف إذا سبقتها ياء كُتبت ممدودة (قائمة) كراهة توالي ياءين.", "ref": "المحاضرة الثامنة، ص 3 – فائدة الألف المسبوقة بياء"}, {"id": 43, "lec": 8, "topic": "م8: الألف واللام الشمسية والقمرية", "q": "بحسب نص (من الأدب الاجتماعي) الذي نصح فيه الشيخُ الصبيَّ، ما أثر (التزاور) بين الأهل والأصدقاء؟", "opts": ["يحصل الانشقاق والافتراق وتُمحى العشرة", "تلتئم رابطة المحبة وتقوى أواصر المودة وينمّي الخلق الكريم", "يؤدي إلى العزلة والخلو بالنفس", "يمنع نجاح الحضارات وبزوغ الثقافات"], "ans": 1, "exp": "نصّت القطعة على أن بالتزاور تلتئم رابطة المحبة وتقوى أواصر المودة وينمّي الخلق الكريم، وبدونه يحصل الانشقاق والافتراق.", "ref": "المحاضرة الثامنة، ص 3 – نص من الأدب الاجتماعي"}, {"id": 44, "lec": 8, "topic": "م8: الألف واللام الشمسية والقمرية", "q": "تُسمى اللام المتصلة بالاسم (اللام القمرية) إذا تحققت فيها الصفتان التاليتان:", "opts": ["لا تُلفظ، ويكون الحرف الذي يليها مشدداً", "لا تُلفظ، ويكون الحرف الذي يليها غير مشدد", "تُلفظ، ويكون الحرف الذي يليها مشدداً", "تُلفظ (يُنطق بها)، ويكون الحرف الذي يليها غير مشدد"], "ans": 3, "exp": "اللام القمرية تُنطق بوضوح ولا يُشدد الحرف القمري بعدها.", "ref": "المحاضرة الثامنة، ص 3 – الحروف الشمسية والقمرية"}, {"id": 45, "lec": 8, "topic": "م8: الألف واللام الشمسية والقمرية", "q": "كم يبلغ عدد الحروف القمرية وعدد الحروف الشمسية في اللغة العربية؟", "opts": ["أربعة عشر حرفاً قمرياً، وأربعة عشر حرفاً شمسياً", "خمسة عشر حرفاً قمرياً، وثلاثة عشر حرفاً شمسياً", "اثنا عشر حرفاً قمرياً، وستة عشر حرفاً شمسياً", "ثلاثة عشر حرفاً قمرياً، وخمسة عشر حرفاً شمسياً"], "ans": 0, "exp": "تنقسم الحروف الهجائية بالتساوي بين القمرية (14 حرفاً) والشمسية (14 حرفاً).", "ref": "المحاضرة الثامنة، ص 3 – الحروف الشمسية والقمرية"}, {"id": 46, "lec": 8, "topic": "م8: الألف واللام الشمسية والقمرية", "q": "تُجمع الحروف القمرية الأربعة عشر في عبارة واحدة مشهورة، فما هي؟", "opts": ["طب ثم صل رحماً تفز ضف ذا نعم", "قطب جد", "أبغ حجك وخف عقيمه", "سألتمونيها"], "ans": 2, "exp": "ذكرت الفائدة أن الحروف القمرية تُجمع في عبارة (أبغ حجك وخف عقيمه).", "ref": "المحاضرة الثامنة، ص 3 – فائدة الحروف القمرية"}, {"id": 47, "lec": 8, "topic": "م8: الألف واللام الشمسية والقمرية", "q": "ما الصفة التي تميّز (اللام الشمسية) والحرف الذي يأتي بعدها؟", "opts": ["تُلفظ اللام ويكون الحرف الذي بعدها غير مشدد", "لا يُنطق باللام ولا تُلفظ ويكون الحرف الذي بعدها مشدداً", "تُلفظ اللام ويكون الحرف الذي بعدها مشدداً", "لا تُلفظ اللام ويكون الحرف الذي بعدها ساكناً غير مشدد"], "ans": 1, "exp": "تُدغم اللام الشمسية في الحرف الذي بعدها فلا تُنطق ويصبح الحرف الشمسي مشدداً.", "ref": "المحاضرة الثامنة، ص 3 – الحروف الشمسية والقمرية"}, {"id": 48, "lec": 8, "topic": "م8: الألف واللام الشمسية والقمرية", "q": "أي مجموعة من الكلمات التالية — مما ورد في جدول الأمثلة — تبدأ جميعها بحروف شمسية؟", "opts": ["الأول، البدن، الجراح، الحمام، الخوف", "العمل، الغمام، الفتح، القصد، الكتاب", "المودة، الوطن، الهوية، الصبر، الليل", "التين، الثواب، الدر، الذنب، الضيف، الطيبة، الظلام، الليل"], "ans": 3, "exp": "جميع الحروف (ت، ث، د، ذ، ض، ط، ظ، ل) حروف شمسية بخلاف حروف بقية الخيارات التي تحتوي على حروف قمرية.", "ref": "المحاضرة الثامنة، ص 3–4 – جدول الحروف الشمسية والقمرية"}, {"id": 49, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "ورد تفصيل مخرجَي حرفَي (الضاد والظاء) في كتاب (العقد الفريد في فن التجويد)، فمن هو مؤلف هذا الكتاب؟", "opts": ["الصاحب بن عباد", "علي أحمد صبرة", "كمال الدين بن الأنباري", "الجاحظ"], "ans": 1, "exp": "نسب المنهج كتاب (العقد الفريد في فن التجويد) إلى مؤلفه علي أحمد صبرة.", "ref": "المحاضرة التاسعة، ص 4 – الفرق بين الضاد والظاء"}, {"id": 50, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "وفقاً لما جاء في كتاب (العقد الفريد في فن التجويد)، من أين يخرج حرف (الضاد)؟", "opts": ["من إحدى حافتي اللسان مما يلي الأضراس", "من مقدمة اللسان مع أطراف الثنايا من قرب اللثة", "من أقصى اللسان مع ما يحاذيه من الحنك الأعلى", "من طرف اللسان وأصول الثنايا السفلى"], "ans": 0, "exp": "مخرج الضاد هو إحدى حافتي اللسان مما يلي الأضراس.", "ref": "المحاضرة التاسعة، ص 4 – مخارج اللسان"}, {"id": 51, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "من أين يخرج حرف (الظاء) عند الكلام على مخارج اللسان؟", "opts": ["من إحدى حافتي اللسان مما يلي الأضراس", "من وسط اللسان مع الحنك الأعلى", "من أقصى الحلق", "من مقدمة اللسان مع أطراف الثنايا من قرب اللثة"], "ans": 3, "exp": "هذا هو المخرج الدقيق لحرف الظاء كما ورد في النص.", "ref": "المحاضرة التاسعة، ص 4 – مخارج اللسان"}, {"id": 52, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "يلفظ بعض العرب في غير العراق (كعامة المصريين والفلسطينيين) حرف (الضاد) في الكلام العامي بصوت آخر، فما هو؟", "opts": ["زاياً، فيقولون في (ضحك): (زحك)", "طاءً، فيقولون في (ضحك): (طحك)", "دالاً، فيقولون في (ضحك): (دحك)", "ذالاً، فيقولون في (ضحك): (ذحك)"], "ans": 2, "exp": "أشار النص إلى نطق الضاد دالاً عند عامة المصريين والفلسطينيين.", "ref": "المحاضرة التاسعة، ص 4 – نطق الضاد والظاء"}, {"id": 53, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "كيف يُلفظ حرف (الظاء) في الكلام العامي عند بعض العرب في غير العراق في كلمة مثل (الحفظ) بمعنى الاستظهار؟", "opts": ["زاياً، فيقولون (الحفز)", "دالاً، فيقولون (الحفد)", "ذالاً، فيقولون (الحفذ)", "صاداً، فيقولون (الحفص)"], "ans": 0, "exp": "يُلفظ حرف الظاء زاياً في كلامهم العامي مثل (الحفظ ← الحفز).", "ref": "المحاضرة التاسعة، ص 4 – نطق الضاد والظاء"}, {"id": 54, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "من حيث الرسم الإملائي، ما العلاقة الصحيحة التي تميّز شكل حرفَي (الضاد) و(الظاء)؟", "opts": ["الضاد أخت الطاء بالرسم، والظاء أخت الصاد بالرسم", "الضاد أخت الصاد بالرسم، والظاء أخت الطاء بالرسم", "الضاد أخت الدال بالرسم، والظاء أخت الذال بالرسم", "كلاهما أخت الصاد بالرسم"], "ans": 1, "exp": "الضاد تشبه الصاد في الرسم، والظاء تشبه الطاء، ولا يجوز وضع إحداهما موضع الأخرى.", "ref": "المحاضرة التاسعة، ص 4 – الرسم الإملائي"}, {"id": 55, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "عُني علماء اللغة السابقون بدراسة الضاد والظاء ووضعوا فيهما مؤلفات، منها كتاب (الضاد والظاء) للصاحب بن عباد المتوفى سنة:", "opts": ["577 هـ", "246 هـ", "385 هـ", "450 هـ"], "ans": 2, "exp": "ذُكر تاريخ وفاة الصاحب بن عباد في المنهج بسنة (385هـ).", "ref": "المحاضرة التاسعة، ص 4 – المؤلفات في الضاد والظاء"}, {"id": 56, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "بالإضافة إلى الصاحب بن عباد، من هو العالم الآخر الذي أشار المنهج إلى تأليفه كتاباً في (الضاد والظاء) وتوفي سنة (577 هـ)؟", "opts": ["علي أحمد صبرة", "ابن جني", "أبو الأسود الدؤلي", "كمال الدين بن الأنباري"], "ans": 3, "exp": "ذكر النص كتاب (الضاد والظاء) للصاحب بن عباد (385هـ) ولكمال الدين بن الأنباري (577هـ).", "ref": "المحاضرة التاسعة، ص 4 – المؤلفات في الضاد والظاء"}, {"id": 57, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "لما التبس رسم (الضاد والظاء) في جملة من المفردات العربية، ما الأساس الذي جعله العلماء معياراً للتمييز بينهما؟", "opts": ["الدلالة (المعنى)", "عدد الحروف", "الموقع الإعرابي", "اللهجة العامية"], "ans": 0, "exp": "جعلوا الدلالة أساساً للتمييز بين الضاد والظاء عند التباس الرسم.", "ref": "المحاضرة التاسعة، ص 4 – التمييز الدلالي"}, {"id": 58, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "يقول العرب في التمييز الدلالي بين الحرفين (بيظ النمل) بـ:", "opts": ["الضاد أخت الصاد؛ تمييزاً له عن (البيض)", "الظاء أخت الطاء؛ تمييزاً له عن (البيض) بالضاد أخت الصاد", "الظاء أخت الصاد؛ لأن النمل مؤنث", "الضاد والظاء معاً دون فرق"], "ans": 1, "exp": "استُعملت الظاء في (بيظ النمل) للتمييز الدلالي عن (البيض) بالضاد.", "ref": "المحاضرة التاسعة، ص 4 – التمييز الدلالي"}, {"id": 59, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "يميّز العرب دلالياً بين (ضهر الجبل) و(ظهر كل شيء) بكتابة:", "opts": ["كليهما بالظاء أخت الطاء", "(ظهر الجبل) بالظاء، و(ضهر كل شيء) بالضاد", "(ضهر الجبل) بالضاد، تمييزاً له عن (ظهر كل شيء) بالظاء", "كليهما بالضاد أخت الصاد"], "ans": 2, "exp": "جعلوا (ضهر الجبل) بالضاد للتمييز عن (ظهر كل شيء) بالظاء.", "ref": "المحاضرة التاسعة، ص 4 – التمييز الدلالي"}, {"id": 60, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "لماذا يكتفي اللغويون غالباً بحصر المواد التي تُستعمل فيها (الظاء) في اللغة العربية؟", "opts": ["لأنها أكثر عدداً من مواد الضاد", "لأنها لا تتغير دلالتها أبداً", "لأن الضاد غير موجودة في المعاجم القديمة", "لأن المواد التي تُستعمل فيها (الظاء) أقل من المواد التي تُكتب بـ (الضاد)"], "ans": 3, "exp": "حصر الأقل أيسر لضبط الإملاء، وقد نصّ المنهج على أن مواد الظاء أقل من مواد الضاد.", "ref": "المحاضرة التاسعة، ص 4 – حصر مواد الظاء"}, {"id": 61, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "يُقال (بظّ العودُ) أي حرّك أوتاره وأعدّ للضرب، أما كلمة (البضّ) بالضاد فمعناها:", "opts": ["الصوت المرتفع", "النصيب والحظ", "الجسد الرقيق", "العود المكسور"], "ans": 2, "exp": "فرّق المنهج بين (بظّ) بالظاء لتحريك أوتار العود، و(البضّ) بالضاد بمعنى الجسد الرقيق.", "ref": "المحاضرة التاسعة، ص 4 – مفردات الظاء والضاد"}, {"id": 62, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "ما معنى الفعل (بهظ) ومنه قولنا (أسعار باهظة)؟", "opts": ["تعب، وأسعار باهظة أي لا تُطاق", "سهل، وأسعار باهظة أي رخيصة", "نافس، وأسعار باهظة أي متقلبة", "غضب، وأسعار باهظة أي ممنوعة"], "ans": 0, "exp": "(بهظ) بمعنى تعب وأثقل، والأسعار الباهظة هي التي لا تُطاق.", "ref": "المحاضرة التاسعة، ص 4 – مفردات الظاء والضاد"}, {"id": 63, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "سُمّي (الجاحظ) — وهو من أئمة الأدب العربي — بهذا اللقب نسبة إلى (جحوظ عينيه)، فما معنى (الجحوظ)؟", "opts": ["حدة البصر", "النظر بمؤخرة العين", "سواد الحدقة", "نتوء حدقة العين"], "ans": 3, "exp": "الجحوظ يعني نتوء حدقة العين، وبسببه سُمي الجاحظ.", "ref": "المحاضرة التاسعة، ص 4 – مفردات الظاء والضاد"}, {"id": 64, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "ما الفرق الدلالي بين (الحظ) بالظاء و(الحضّ) بالضاد؟", "opts": ["الحظ: الحثّ، والحضّ: النصيب", "الحظ: النصيب، والحضّ: الحثّ", "الحظ: الرفعة، والحضّ: الذل", "الحظ: أسفل الجبل، والحضّ: أعلى الجبل"], "ans": 1, "exp": "الحظ بالظاء هو النصيب، أما الحضّ بالضاد فمعناه الحثّ.", "ref": "المحاضرة التاسعة، ص 4 – مفردات الظاء والضاد"}, {"id": 65, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "(المحظوظ) هو ذو الحظ، أما (الحضيض) بالضاد فمعناه:", "opts": ["سيء الحظ", "القصب لحبس الغنم", "الحمية والغضب", "أسفل الجبل"], "ans": 3, "exp": "ذكر المنهج أن المحظوظ ذو الحظ، أما الحضيض فأسفل الجبل.", "ref": "المحاضرة التاسعة، ص 4 – مفردات الظاء والضاد"}, {"id": 66, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "ما المقصود بـ (الحظيرة) بحسب ما ورد في قائمة مفردات الظاء؟", "opts": ["الوعاء الذي يُحفظ فيه الطعام", "الخوص من القصب لحبس الغنم", "المكان المرتفع من الأرض", "سوق مشهور في الجاهلية"], "ans": 1, "exp": "عُرّفت الحظيرة في النص بأنها الخوص من القصب لحبس الغنم.", "ref": "المحاضرة التاسعة، ص 4 – مفردات الظاء والضاد"}, {"id": 67, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "ما معنى كلمة (الحفيظة) بالظاء؟", "opts": ["الحميّة", "الذاكرة", "الرفعة", "حقيبة النقود"], "ans": 0, "exp": "الحفيظة معناها الحميّة، بخلاف الحافظة (الذاكرة) والحظوة (الرفعة).", "ref": "المحاضرة التاسعة، ص 5 – مفردات الظاء والضاد"}, {"id": 68, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "يُقصد بمصطلح (التحفّظ) في قائمة مفردات الظاء:", "opts": ["استظهار الكتاب", "ما يُحفظ من شعر ونثر", "التيقّظ، وقلّة الغفلة", "البخل والشح"], "ans": 2, "exp": "التحفظ معناه التيقظ وقلة الغفلة.", "ref": "المحاضرة التاسعة، ص 5 – مفردات الظاء والضاد"}, {"id": 69, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "أي من المفردات التالية تُطلق بمعنى (الذاكرة)؟", "opts": ["الحفيظة", "الحافظة", "المحفوظات", "الحظوة"], "ans": 1, "exp": "الحافظة هي الذاكرة، ومحفظة النقود حقيبتها، والمحفوظات ما يُحفظ من شعر ونثر.", "ref": "المحاضرة التاسعة، ص 5 – مفردات الظاء والضاد"}, {"id": 70, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "ما معنى كلمة (الحظوة) بالظاء؟", "opts": ["النصيب القليل", "الحميّة", "شدة المرارة", "الرفعة"], "ans": 3, "exp": "الحظوة معناها الرفعة.", "ref": "المحاضرة التاسعة، ص 5 – مفردات الظاء والضاد"}, {"id": 71, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "كلمة (الحنظل) تُكتب بالظاء وتدل على:", "opts": ["خشونة العيش", "لهيب النار", "نبات شديد المرارة", "القطعة من الخشب"], "ans": 2, "exp": "الحنظل هو نبات شديد المرارة.", "ref": "المحاضرة التاسعة، ص 5 – مفردات الظاء والضاد"}, {"id": 72, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "ما معنى (الشظف) بالظاء؟", "opts": ["خشونة العيش", "القطعة من الخشب", "لهيب النار وحرّ الشمس", "أجزاء القنابل"], "ans": 0, "exp": "الشظف هو خشونة العيش، بينما الشظية القطعة من الخشب، والشواظ لهيب النار.", "ref": "المحاضرة التاسعة، ص 5 – مفردات الظاء والضاد"}, {"id": 73, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "الكلمة التي تُكتب بالظاء وتعني (لهيب النار، وحرّ الشمس) هي:", "opts": ["الشظية", "الشظف", "الشواظ", "القيظ"], "ans": 2, "exp": "الشواظ هو لهيب النار وحرّ الشمس (أما القيظ فصميم الصيف وشدة الحر).", "ref": "المحاضرة التاسعة، ص 5 – مفردات الظاء والضاد"}, {"id": 74, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "ما المقصود بـ (الظئر) بالظاء؟", "opts": ["التي تُرضع ولدَ غيرها", "حدّ السيف", "الوعاء", "الرحيل"], "ans": 0, "exp": "الظئر هي المرأة التي ترضع ولد غيرها.", "ref": "المحاضرة التاسعة، ص 5 – مفردات الظاء والضاد"}, {"id": 75, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "تُطلق كلمة (الظبة) بالظاء على:", "opts": ["الذكاء وحلاوة المنطق", "حدّ السيف", "قصب الحيوان الذي عليه اللحم", "التي ترضع ولد غيرها"], "ans": 1, "exp": "الظبة معناها حدّ السيف.", "ref": "المحاضرة التاسعة، ص 5 – مفردات الظاء والضاد"}, {"id": 76, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "ما الفرق في المعنى بين (الظرف) و(الظرافة)؟", "opts": ["الظرف: الرحيل، والظرافة: الفيء", "الظرف: حد السيف، والظرافة: الفوز", "الظرف: الكبرياء، والظرافة: الرقة", "الظرف: الوعاء، والظرافة: الذكاء وحلاوة المنطق"], "ans": 3, "exp": "هذا هو التفريق الدقيق بين اللفظين في قائمة مفردات الظاء.", "ref": "المحاضرة التاسعة، ص 5 – مفردات الظاء والضاد"}, {"id": 77, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "ما معنى كلمة (الظعن) بالظاء؟", "opts": ["الرحيل", "العطش", "الشك", "النصح والتذكير"], "ans": 0, "exp": "الظعن معناه الرحيل.", "ref": "المحاضرة التاسعة، ص 5 – مفردات الظاء والضاد"}, {"id": 78, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "تأتي كلمة (الظفر) بالظاء بمعنى (الفوز والانتصار) وبمعنى (مادة قرنية في أطراف الأصابع جمعها أظفار)، أما (ضفر الشعر) بالضاد فمعناها:", "opts": ["قصّه وتهذيبه", "تلوينه", "نسجه بعضه فوق بعض", "تغطيته"], "ans": 2, "exp": "ضفر الشعر بالضاد يعني نسجه بعضه فوق بعض، بخلاف الظفر بالظاء.", "ref": "المحاضرة التاسعة، ص 5 – مفردات الظاء والضاد"}, {"id": 79, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "ما الفرق الدلالي بين (ظلّ) بالظاء و(ضلّ) بالضاد؟", "opts": ["(ظلّ): تاه، و(ضلّ): دام", "(ظلّ): بخل، و(ضلّ): شكّ", "(ظلّ): نقص، و(ضلّ): زاد", "(ظلّ): دام (والظل: الفيء)، أما (ضلّ): تاه"], "ans": 3, "exp": "الظل هو الفيء وظلّ بمعنى دام، في حين أن ضلّ بالضاد تعني تاه.", "ref": "المحاضرة التاسعة، ص 5 – مفردات الظاء والضاد"}, {"id": 80, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "يُعرّف (الظلم) في المنهج بأنه (وضع الشيء في غير موضعه، والجور)، أما (الظمأ) فمعناه:", "opts": ["الجوع الشديد", "العطش", "الشك", "الشناعة"], "ans": 1, "exp": "الظمأ معناه العطش (أما الجوع الشديد فهو المرظ).", "ref": "المحاضرة التاسعة، ص 5 – مفردات الظاء والضاد"}, {"id": 81, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "ما الفرق الصحيح بين (الظن) بالظاء و(الضنّ) بالضاد؟", "opts": ["الظن: البخل، والضنّ: الشك", "الظن: الشك، والضنّ: البخل (والضنين: البخيل)", "الظن: الغضب، والضنّ: الداء", "الظن: اليقين، والضنّ: الكرم"], "ans": 1, "exp": "الظن هو الشك، والضنّ بالضاد هو البخل ومنه الضنين أي البخيل.", "ref": "المحاضرة التاسعة، ص 5 – مفردات الظاء والضاد"}, {"id": 82, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "تأتي كلمة (الظهر) لمعنيين (الوقت المعلوم وهو ساعة الزوال، وضد البطن)، أما الفعل (تظاهروا) فمعناه:", "opts": ["اختفوا عن الأنظار", "تشاجروا وتقاتلوا", "تفاخروا بالكبرياء", "تدابروا أو تعاونوا"], "ans": 3, "exp": "نصّ المنهج على أن (تظاهروا) معناها: تدابروا أو تعاونوا.", "ref": "المحاضرة التاسعة، ص 5 – مفردات الظاء والضاد"}, {"id": 83, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "(العظم) هو قصب الحيوان الذي عليه اللحم و(العظمة) الكبرياء، أما (عكاظ) فهو:", "opts": ["سوق مشهور في عصر ما قبل الإسلام", "اسم من أسماء جهنم", "نبات شديد المرارة", "خيط يُنظم به اللؤلؤ"], "ans": 0, "exp": "عكاظ سوق مشهور في عصر ما قبل الإسلام ويُكتب بالظاء.", "ref": "المحاضرة التاسعة، ص 5 – مفردات الظاء والضاد"}, {"id": 84, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "ما الفرق بين (الغيظ) بالظاء و(غاض الماء) بالضاد؟", "opts": ["الغيظ: نقص، وغاض الماء: زاد وسال", "الغيظ: شدة الحر، وغاض الماء: غلى", "الغيظ: الغضب، وغاض الماء: نقص", "الغيظ: الشناعة، وغاض الماء: جمد"], "ans": 2, "exp": "الغيظ هو الغضب، أما غاض الماء بالضاد فمعناه نقص (بخلاف فاض أي زاد وسال).", "ref": "المحاضرة التاسعة، ص 5 – مفردات الظاء والضاد"}, {"id": 85, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "ما الفرق في المعنى بين (الفظاظة) و(الفظاعة)؟", "opts": ["الفظاظة: الشناعة، والفظاعة: القوة والغلظة", "الفظاظة: الرقة، والفظاعة: الغلظة", "الفظاظة: الغضب، والفظاعة: العطش", "الفظاظة: القوة والغلظة، والفظاعة: الشناعة"], "ans": 3, "exp": "الفظاظة تعني القوة والغلظة (والغلظة ضد الرقة)، بينما الفظاعة تعني الشناعة.", "ref": "المحاضرة التاسعة، ص 5 – مفردات الظاء والضاد"}, {"id": 86, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "يُقال (فاظ) بالظاء بمعنى (مات)، و(فاض الماء) بالضاد بمعنى (زاد وسال)، ما المعلومة الدقيقة الإضافية التي ذكرها المنهج حول (فاض) بالضاد؟", "opts": ["تأتي بمعنى (مات) أيضاً", "تأتي بمعنى (نقص) أيضاً", "لا تُستعمل إلا مع الماء فقط", "تأتي بمعنى (غضب) أيضاً"], "ans": 0, "exp": "نصّ المنهج حرفياً: «فاظ: مات. و(فاض) الماء: زاد وسال، وتأتي بمعنى مات أيضاً».", "ref": "المحاضرة التاسعة، ص 5 – مفردات الظاء والضاد"}, {"id": 87, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "ما الفرق الدلالي بين (التقريظ) بالظاء و(التقريض) بالضاد؟", "opts": ["التقريظ: صناعة الشعر، والتقريض: المدح", "التقريظ: الهجاء، والتقريض: المدح", "التقريظ: المدح، والتقريض: صناعة الشعر", "التقريظ: الغضب، والتقريض: البخل"], "ans": 2, "exp": "التقريظ بالظاء هو المدح، أما التقريض بالضاد فصناعة الشعر.", "ref": "المحاضرة التاسعة، ص 5 – مفردات الظاء والضاد"}, {"id": 88, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "ما المعنى الصحيح لكل من (القيظ) و(الكظ) على التوالي؟", "opts": ["القيظ: شدة الحرب، والكظ: شدة الحر", "القيظ: صميم الصيف وشدة الحر، والكظ: شدة الحرب", "القيظ: الغضب، والكظ: النار واللهب", "القيظ: لهيب النار، والكظ: خشونة العيش"], "ans": 1, "exp": "هذان هما المعنيان المذكوران حرفياً للفظين في المنهج.", "ref": "المحاضرة التاسعة، ص 5 – مفردات الظاء والضاد"}, {"id": 89, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "ما معنى (اللظى) و(لظى) في قائمة مفردات الظاء؟", "opts": ["اللظى: الجوع الشديد، ولظى: الداء", "اللظى: شدة الحرب، ولظى: السيف", "اللظى: النار أو اللهب، ولظى: اسم جهنم", "اللظى: العطش، ولظى: الصحراء"], "ans": 2, "exp": "اللظى هو النار أو اللهب، ولظى اسم من أسماء جهنم.", "ref": "المحاضرة التاسعة، ص 5 – مفردات الظاء والضاد"}, {"id": 90, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "يُقصد بـ (اللحظ) النظر بمؤخرة العين، وبـ (لفظ) رمى أو نطق بالكلام، فما معنى (لمظ)؟", "opts": ["أبصر بعينه", "حرّك شفتيه لابتلاع ما علق بالأسنان", "تعب وأعياه السير", "نطق بالكلام خفية"], "ans": 1, "exp": "لمظ بالظاء تعني حرّك شفتيه لابتلاع ما علق بالأسنان.", "ref": "المحاضرة التاسعة، ص 6 – مفردات الظاء والضاد"}, {"id": 91, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "ما الفرق في المعنى بين (المرظ) بالظاء و(المرض) بالضاد؟", "opts": ["المرظ: الجوع الشديد، والمرض: الداء", "المرظ: الداء، والمرض: الجوع الشديد", "المرظ: العطش، والمرض: التعب", "المرظ: الغضب، والمرض: البخل"], "ans": 0, "exp": "المرظ بالظاء هو الجوع الشديد، أما المرض بالضاد فهو الداء.", "ref": "المحاضرة التاسعة، ص 6 – مفردات الظاء والضاد"}, {"id": 92, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "ما معنى كلمة (النظير) بالظاء؟", "opts": ["الذهب والفضة", "الحسن والجمال", "العين الباصرة", "المثيل"], "ans": 3, "exp": "النظير هو المثيل (في حين أن النضر والنضرة الحسن، والنضار الذهب والفضة).", "ref": "المحاضرة التاسعة، ص 6 – مفردات الظاء والضاد"}, {"id": 93, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "(النظم) يعني التأليف، فما معنى (النظام) بحسب المنهج؟", "opts": ["تعيين الوظيفة", "كل خيط يُنظم به اللؤلؤ، ومنه الطريق أو العادة", "الدوام والاستمرار", "الترغيب والنصح والتذكير"], "ans": 1, "exp": "هذا هو التعريف الوارد للنظام في المحاضرة التاسعة.", "ref": "المحاضرة التاسعة، ص 6 – مفردات الظاء والضاد"}, {"id": 94, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "ما الفرق الدلالي بين (الناظرة) بالظاء و(الناضرة) بالضاد؟", "opts": ["الناظرة: العين، والناضرة: الجميلة", "الناظرة: الجميلة، والناضرة: العين", "الناظرة: المثيلة، والناضرة: الذهبية", "الناظرة: الذاكرة، والناضرة: الحميّة"], "ans": 0, "exp": "الناظرة هي العين (ونظر: أبصر بعينه)، أما الناضرة بالضاد فهي الجميلة.", "ref": "المحاضرة التاسعة، ص 6 – مفردات الظاء والضاد"}, {"id": 95, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "إذا كان (النضر) و(النضرة) بالضاد يعنيان (الحسن)، فما معنى (النضار) بالضاد؟", "opts": ["المثيل", "الخشب الجيد", "العين الجميلة", "الذهب والفضة"], "ans": 3, "exp": "النضار بالضاد يُطلق على الذهب والفضة.", "ref": "المحاضرة التاسعة، ص 6 – مفردات الظاء والضاد"}, {"id": 96, "lec": 9, "topic": "م9: الفرق بين الضاد والظاء", "q": "أي التطابقات التالية صحيح تماماً لمعاني مفردات الظاء (الوعظ، التوظيف، المواظبة، اليقظة)؟", "opts": ["الوعظ: الدوام، المواظبة: النصح، اليقظة: النوم", "الوعظ: التذكير، التوظيف: التأليف، اليقظة: الغفلة", "الوعظ: الترغيب والنصح والتذكير، التوظيف: تعيين الوظيفة، المواظبة: الدوام، اليقظة: نقيض النوم", "الوعظ: الجور، التوظيف: الوعاء، المواظبة: الرحيل، اليقظة: النظر بمؤخرة العين"], "ans": 2, "exp": "هذه هي المعاني الأربعة الواردة في ختام المحاضرة التاسعة.", "ref": "المحاضرة التاسعة، ص 6 – ختام مفردات الظاء"}, {"id": 97, "lec": 10, "topic": "م10: الجموع وصعب الجموع", "q": "يُعرّف (الجمع) في علم النحو بأنه ما دلّ على أكثر من اثنين أو اثنتين، وله في اللغة العربية ثلاثة أنواع رئيسة هي:", "opts": ["جمع القلة، وجمع الكثرة، وصيغة منتهى الجموع", "جمع المذكر، وجمع المؤنث، والملحق بالجمع", "جمع المذكر السالم، وجمع المؤنث السالم، وجمع التكسير", "الجمع القياسي، والجمع السماعي، وجمع الجمع"], "ans": 2, "exp": "هذه هي الأنواع الثلاثة الرئيسة للجموع في اللغة العربية كما وردت في المنهج.", "ref": "المحاضرة العاشرة، ص 6 – الجموع في اللغة العربية"}, {"id": 98, "lec": 10, "topic": "م10: الجموع وصعب الجموع", "q": "يُصاغ (جمع المذكر السالم) بزيادة واو ونون في حالة الرفع، وياء ونون في حالتي النصب والجر على المفرد:", "opts": ["دون تغيير في بناء المفرد", "مع حذف الحرف الأخير من المفرد", "مع تبديل في حركات المفرد", "مع زيادة ألف وتاء قبل النون"], "ans": 0, "exp": "سُمّي سالماً لأن بناء مفرده يسلم من التغيير مثل (طالب – طالبون / طالبين).", "ref": "المحاضرة العاشرة، ص 6 – أولاً: جمع المذكر السالم"}, {"id": 99, "lec": 10, "topic": "م10: الجموع وصعب الجموع", "q": "ما الشرط الواجب توافره في الاسم ليُجمع (جمع مذكر سالماً)، وما علامات إعرابه؟", "opts": ["أن يكون مذكراً عاقلاً أو غير عاقل، ويُعرب بالحركات الظاهرة", "أن يكون علماً مؤنثاً أو مذكراً، ويُرفع بالضمة وينصب بالفتحة", "أن يكون صفة لغير العاقل، ويُرفع بالألف وينصب بالياء", "أن يكون علماً مذكراً عاقلاً أو صفة لمذكر عاقل، ويُرفع بالواو وينصب ويُجر بالياء"], "ans": 3, "exp": "هذا هو الشرط وعلامات الإعراب المحددة لجمع المذكر السالم في المنهج.", "ref": "المحاضرة العاشرة، ص 6 – أولاً: جمع المذكر السالم"}, {"id": 100, "lec": 10, "topic": "م10: الجموع وصعب الجموع", "q": "يُشترط في الاسم الذي يُجمع (جمع مؤنث سالماً) بزيادة ألف وتاء في آخره دون تغيير في بنيته أن يكون:", "opts": ["مؤنثاً حقيقياً فقط", "مؤنثاً حقيقياً أو مجازياً", "علماً مؤنثاً عاقلاً فقط", "صفة لمؤنث حقيقي فقط"], "ans": 1, "exp": "يشمل شرط جمع المؤنث السالم كلاً من المؤنث الحقيقي والمجازي.", "ref": "المحاضرة العاشرة، ص 6 – ثانياً: جمع المؤنث السالم"}, {"id": 101, "lec": 10, "topic": "م10: الجموع وصعب الجموع", "q": "ما هي علامة إعراب (جمع المؤنث السالم) في حالتي النصب والجر؟", "opts": ["الفتحة الظاهرة", "الياء نيابة عن الكسرة", "الضمة المقدرة", "الكسرة نيابة عن الفتحة"], "ans": 3, "exp": "يُرفع جمع المؤنث السالم بالضمة، ويُنصب ويُجر بالكسرة نيابة عن الفتحة.", "ref": "المحاضرة العاشرة، ص 6 – ثانياً: جمع المؤنث السالم"}, {"id": 102, "lec": 10, "topic": "م10: الجموع وصعب الجموع", "q": "ما الذي يميّز (جمع التكسير) مثل (كتاب – كتب، رجل – رجال، مدينة – مدن)؟", "opts": ["زيادة واو ونون أو ياء ونون على المفرد", "زيادة ألف وتاء مع سلامة بناء المفرد", "دلالته على الجمع بتغيير في صورة المفرد (بزيادة أو حذف أو تبديل في الحركات)", "إعرابه بالحروف دائماً بدلاً من الحركات"], "ans": 2, "exp": "سُمي جمع تكسير لتغيّر صورة مفرده بإحدى هذه الصور الثلاث.", "ref": "المحاضرة العاشرة، ص 6 – ثالثاً: جمع التكسير"}, {"id": 103, "lec": 10, "topic": "م10: الجموع وصعب الجموع", "q": "وفقاً لجدول (صعب الجموع في اللغة العربية)، ما الجمع الصحيح لكل من (طاووس) و(هُدهُد)؟", "opts": ["طواويس، وهَدَاهِد", "طاووسات، وهُدهُدون", "أطواس، وهُدُود", "طواوسة، وهَداويد"], "ans": 0, "exp": "ورد في الجدول: طاووس: طواويس، وهُدهد: هداهد.", "ref": "المحاضرة العاشرة، ص 6 – جدول صعب الجموع"}, {"id": 104, "lec": 10, "topic": "م10: الجموع وصعب الجموع", "q": "ما الجمع الصحيح لكل من (عُقَاب) و(غُرَاب) في جدول صعب الجموع؟", "opts": ["عُقبان، وغُرب", "أَعْقُب، وغِرْبَان", "عقائب، وأغربة", "عواقب، وغوارب"], "ans": 1, "exp": "نصّ الجدول على: عُقاب: أَعْقُب، غُراب: غِرْبَان.", "ref": "المحاضرة العاشرة، ص 6 – جدول صعب الجموع"}, {"id": 105, "lec": 10, "topic": "م10: الجموع وصعب الجموع", "q": "ما الجمع الصحيح لكل من (جَرْو) و(حِرْبَاء)؟", "opts": ["أجروة، وحرباءات", "جِرَاء، وحَرَابِي", "جراوى، وحرابيب", "جِروان، وأحربة"], "ans": 1, "exp": "ورد في الجدول: جَرو: جِراء، وحِرباء: حَرابي.", "ref": "المحاضرة العاشرة، ص 6 – جدول صعب الجموع"}, {"id": 106, "lec": 10, "topic": "م10: الجموع وصعب الجموع", "q": "ما الجمع الصحيح لكلمة (دَاء) وللكلمة (جَبين) على التوالي؟", "opts": ["داءات، وجبائن", "أدوية، وأجبان", "دوى، وجُبناء", "أدواء، و(أجبُن – أَجْبِنَة – جُبُن)"], "ans": 3, "exp": "ورد في الجدول: داء: أدواء، وجبين: أجبُن – أجبنة – جُبن.", "ref": "المحاضرة العاشرة، ص 7 – جدول صعب الجموع"}, {"id": 107, "lec": 10, "topic": "م10: الجموع وصعب الجموع", "q": "ما الجمع الصحيح لكلمتي (دُنْيَا) و(نَوَاة)؟", "opts": ["دُنى، ونَوى", "دُنياوات، ونوايات", "أدنٍ، وأنوية", "دواني، ونواوي"], "ans": 0, "exp": "ورد في الجدول: دُنيا: دُنى، ونواة: نَوى.", "ref": "المحاضرة العاشرة، ص 7 – جدول صعب الجموع"}, {"id": 108, "lec": 10, "topic": "م10: الجموع وصعب الجموع", "q": "ما الجمع الصحيح لكلمتي (مِطْرَقَة) و(دلو)؟", "opts": ["مطرقات، وأدلوة", "طوارق، ودوالي", "مَطَارِق، و(دِلاء – دُلي)", "مطاريق، ودلوات"], "ans": 2, "exp": "ورد في الجدول: مِطرقة: مطارق، ودلو: دلاء – دلي.", "ref": "المحاضرة العاشرة، ص 7 – جدول صعب الجموع"}, {"id": 109, "lec": 10, "topic": "م10: الجموع وصعب الجموع", "q": "ما الجمع الصحيح لكل من (إِمْبَرَاطُور) و(بؤبؤ) كما ورد في الجدول؟", "opts": ["إمبراطورون، وبؤبؤات", "أباطير، وبوابئ", "أَبَاطِرَة، وبيابي", "مبراطر، وأبؤب"], "ans": 2, "exp": "ورد في الجدول: إمبراطور: أباطرة، وبؤبؤ: بيابي.", "ref": "المحاضرة العاشرة، ص 7 – جدول صعب الجموع"}, {"id": 110, "lec": 10, "topic": "م10: الجموع وصعب الجموع", "q": "ما الجمع الصحيح لكلمتي (ضَبَاب) و(فِيل)؟", "opts": ["أضبّة، وفِيلَة", "ضبابات، وأفيلة", "أضباب، وفيول", "ضبائب، وفيال"], "ans": 0, "exp": "ورد في الجدول جمع ضباب (أضبّة) وجمع فيل (فيلة).", "ref": "المحاضرة العاشرة، ص 7 – جدول صعب الجموع"}, {"id": 111, "lec": 10, "topic": "م10: الجموع وصعب الجموع", "q": "ما الجمع الصحيح لكلمتي (امْرُؤ) و(امْرَأَة) — وهما من الجموع التي تأتي من غير لفظ مفردها؟", "opts": ["امرؤون، وامرآت", "رِجَال، ونِسَاء ونِسْوَة", "أمراء، وأميرات", "مِرَاء، ونِسْوان فقط"], "ans": 1, "exp": "نصّ الجدول على: امرؤ: رجال، وامرأة: نساء ونسوة.", "ref": "المحاضرة العاشرة، ص 7 – جدول صعب الجموع"}, {"id": 112, "lec": 10, "topic": "م10: الجموع وصعب الجموع", "q": "ما الجمع الصحيح لكلمتي (رغيف) و(أَخْطُبُوط)؟", "opts": ["أرغفة، وأخطبوطات", "رغائف، وخَطابيط", "رُغُف، وأخاطيب", "رغفان، وأَخَاطِب"], "ans": 3, "exp": "ورد في الجدول (وتكرر رغيف مرتين): رغيف: رغفان، وأخطبوط: أخاطب.", "ref": "المحاضرة العاشرة، ص 7 – جدول صعب الجموع"}, {"id": 113, "lec": 10, "topic": "م10: الجموع وصعب الجموع", "q": "ما الجمع الصحيح لكلمتي (سَفَرْجَل) و(خازن)؟", "opts": ["سَفَارِج، وخَزَنة", "سفرجلات، وخازنون", "سفاريج، وخزائن", "أسفارج، وأخزنة"], "ans": 0, "exp": "ورد في الجدول: سفرجل: سفارج، وخازن: خزنة (وتكرر خازن مرتين).", "ref": "المحاضرة العاشرة، ص 7 – جدول صعب الجموع"}, {"id": 114, "lec": 10, "topic": "م10: الجموع وصعب الجموع", "q": "ما الجمع الصحيح لكلمتي (عَرْقَلَة) و(يَاقُوت)؟", "opts": ["عرقلات، وياقوتات", "عراقل، ويواقت", "عَرَاقِيل، ويَوَاقِيت", "أعرقلة، وأياقيت"], "ans": 2, "exp": "ورد في الجدول: عرقلة: عراقيل، وياقوت: يواقيت.", "ref": "المحاضرة العاشرة، ص 7 – جدول صعب الجموع"}, {"id": 115, "lec": 10, "topic": "م10: الجموع وصعب الجموع", "q": "جمعا الكلمتين (لُؤْلُؤ) و(كَوْثَر) هُما الجمعان الوحيدان في الجدول اللذان نصّ بجانبهما على أنهما (ممنوعان من الصرف)، فما هما؟", "opts": ["لؤلؤات، وكوثرات", "ألالئ، وأكوثر", "لآلئون، وكواثير", "لَآلِئ، وكَوَاثِر"], "ans": 3, "exp": "أشار الجدول صراحة بجانب (لؤلؤ: لآلئ) و(كوثر: كواثر) بعبارة (ممنوع من الصرف).", "ref": "المحاضرة العاشرة، ص 7 – جدول صعب الجموع"}, {"id": 116, "lec": 10, "topic": "م10: الجموع وصعب الجموع", "q": "ما الجمع الصحيح لكل من (رهط) و(خليل) كما ورد في الجدول؟", "opts": ["رهوط، وخلائل", "أرهط – أراهيط، وأخلاء – خلان", "أرهاط، وخليلون", "رهائط، وأخلة"], "ans": 1, "exp": "ورد في الجدول: رهط: أرهط – أراهيط، وخليل: أخلاء – خلان.", "ref": "المحاضرة العاشرة، ص 7 – جدول صعب الجموع"}, {"id": 117, "lec": 10, "topic": "م10: الجموع وصعب الجموع", "q": "ما الفرق بين جمع (خَلّ) وجمع (خَلَل) في جدول صعب الجموع؟", "opts": ["خَلّ: خلال، وخَلَل: أخلال", "خَلّ: أخلال، وخَلَل: خِلال", "كلاهما يُجمع على (خلال)", "خَلّ: خللون، وخَلَل: خلائل"], "ans": 1, "exp": "ورد في الجدول على التوالي: خلّ: أخلال، وخلل: خلال.", "ref": "المحاضرة العاشرة، ص 7 – جدول صعب الجموع"}, {"id": 118, "lec": 10, "topic": "م10: الجموع وصعب الجموع", "q": "يقع كثيرون في الخلط بين جمع (كُفء) وجمع (كفيف)، فما التفريق الصحيح بينهما كما ورد في الجدول؟", "opts": ["كُفء: أكفّاء فقط، وكفيف: أكفياء", "كُفء: كفؤون، وكفيف: مكفوفون", "كُفء: كفاءة، وكفيف: كفوف", "كُفء: أَكْفَاء – أَكْفياء، وكفيف: أَكِفَّاء"], "ans": 3, "exp": "ورد في الجدول: كفء: أكفاء – أكفياء، وكفيف: أكفّاء.", "ref": "المحاضرة العاشرة، ص 7 – جدول صعب الجموع"}, {"id": 119, "lec": 10, "topic": "م10: الجموع وصعب الجموع", "q": "ما الجمع الصحيح لكلمتي (صاع) و(باطل)؟", "opts": ["أصوع، وأباطيل", "صيعان، وبواطل", "أصواع، وبطلان", "صاعات، وباطلون"], "ans": 0, "exp": "ورد في الجدول: صاع: أصوع، وباطل: أباطيل.", "ref": "المحاضرة العاشرة، ص 7 – جدول صعب الجموع"}, {"id": 120, "lec": 10, "topic": "م10: الجموع وصعب الجموع", "q": "ما الجمع الصحيح لكلمتي (نهار) و(غضنفر)؟", "opts": ["نهارات، وغضنفرات", "أنهار، وغضافير", "أنهر – نُهُر، وغضافر", "نواهر، وأغضنفر"], "ans": 2, "exp": "ورد في الجدول: نهار: أنهر – نُهُر، وغضنفر: غضافر.", "ref": "المحاضرة العاشرة، ص 7 – جدول صعب الجموع"}, {"id": 121, "lec": 10, "topic": "م10: الجموع وصعب الجموع", "q": "ما الجمع الصحيح لكلمتي (بلعوم) و(مضمار)؟", "opts": ["بلعومات، ومضمارات", "بلاعم، ومضامر", "أبلعمة، وأضمرة", "بلاعيم، ومضامير"], "ans": 3, "exp": "ورد في الجدول: بلعوم: بلاعيم، ومضمار: مضامير.", "ref": "المحاضرة العاشرة، ص 7 – جدول صعب الجموع"}, {"id": 122, "lec": 10, "topic": "م10: الجموع وصعب الجموع", "q": "ما الجمع الصحيح لكل من (كروان) و(هواء)؟", "opts": ["كروانات، وهواءات", "كراوين، وأهوية", "كراون، وأهواء", "أكروة، وهوايا"], "ans": 1, "exp": "ورد في الجدول: كروان: كراوين، وهواء: أهوية.", "ref": "المحاضرة العاشرة، ص 7 – جدول صعب الجموع"}, {"id": 123, "lec": 10, "topic": "م10: الجموع وصعب الجموع", "q": "ما الجمع الصحيح لكلمتي (عِقال) و(هرة) كما ورد في الجدول؟", "opts": ["أعقلة، وهرات", "عقائل، وهررة", "عُقل، وهرر", "عقالات، وأهرة"], "ans": 2, "exp": "ورد في الجدول: عقال: عُقل، وهرة: هرر (وتكررت هرة مرتين).", "ref": "المحاضرة العاشرة، ص 7 – جدول صعب الجموع"}, {"id": 124, "lec": 10, "topic": "م10: الجموع وصعب الجموع", "q": "ما الجمع الصحيح لكلمة (سائح) في ختام جدول صعب الجموع؟", "opts": ["سيّاح", "سائحون فقط", "سواحون", "أسوحة"], "ans": 0, "exp": "ورد في ختام الجدول: سائح: سيّاح.", "ref": "المحاضرة العاشرة، ص 7 – جدول صعب الجموع"}];
+const STORAGE_KEY = 'arabic_lec7_10_quiz_v2';
+const PREFS_KEY = 'arabic_lec7_10_prefs_v2';
+const LETTERS = ['أ', 'ب', 'ج', 'د'];
+
+const LEC_LABELS = {
+  all: 'كل الأسئلة (الاختبار الشامل)',
+  '7': 'المحاضرة السابعة — الأفعال وأقسام الكلام',
+  '8': 'المحاضرة الثامنة — الألف واللام الشمسية والقمرية',
+  '9': 'المحاضرة التاسعة — الفرق بين الضاد والظاء',
+  '10': 'المحاضرة العاشرة — الجموع وصعب الجموع'
+};
+
+let prefs = {
+  light: false,
+  fontDelta: 0
+};
+
+let config = {
+  mode: 'instant', // 'instant' | 'exam'
+  timer: 'none',   // 'none' | 'up' | '60'
+  shuffleQ: false,
+  shuffleO: false
+};
+
+let session = null;
+let timerInterval = null;
+let currentReviewFilter = 'all';
+
+// DOM Elements
+const startScreen = document.getElementById('start-screen');
+const quizScreen = document.getElementById('quiz-screen');
+const resultScreen = document.getElementById('result-screen');
+
+const btnStartAll = document.getElementById('btnStartAll');
+const btnResumeSaved = document.getElementById('btnResumeSaved');
+const btnToggleOpts = document.getElementById('btnToggleOpts');
+const quickOptsPanel = document.getElementById('quickOptsPanel');
+const optsArrow = document.getElementById('optsArrow');
+const chkShuffleQ = document.getElementById('chkShuffleQ');
+const chkShuffleO = document.getElementById('chkShuffleO');
+
+const lblCounter = document.getElementById('lblCounter');
+const lblOk = document.getElementById('lblOk');
+const lblBad = document.getElementById('lblBad');
+const liveScoreChips = document.getElementById('liveScoreChips');
+const lblTimer = document.getElementById('lblTimer');
+const progressFill = document.getElementById('progressFill');
+
+const qTopic = document.getElementById('qTopic');
+const qText = document.getElementById('qText');
+const hintBox = document.getElementById('hintBox');
+const btnHint = document.getElementById('btnHint');
+const btnFlag = document.getElementById('btnFlag');
+const optionsList = document.getElementById('optionsList');
+const expBox = document.getElementById('expBox');
+const expTitle = document.getElementById('expTitle');
+const expText = document.getElementById('expText');
+const expRef = document.getElementById('expRef');
+
+const btnPrev = document.getElementById('btnPrev');
+const btnNext = document.getElementById('btnNext');
+const mapModal = document.getElementById('mapModal');
+const mapGrid = document.getElementById('mapGrid');
+const mapModalTitle = document.getElementById('mapModalTitle');
+
+// ================= Preferences =================
+function loadPrefs() {
+  try {
+    const raw = localStorage.getItem(PREFS_KEY);
+    if (raw) prefs = Object.assign(prefs, JSON.parse(raw));
+  } catch (e) {}
+  applyPrefs();
+}
+
+function savePrefs() {
+  try { localStorage.setItem(PREFS_KEY, JSON.stringify(prefs)); } catch (e) {}
+}
+
+function applyPrefs() {
+  document.body.classList.toggle('light-mode', !!prefs.light);
+  const icon = prefs.light ? '🌙' : '☀️';
+  document.getElementById('btnStartTheme').textContent = icon;
+  document.getElementById('btnQuizTheme').textContent = icon;
+  document.documentElement.style.setProperty('--q-size', (18 + prefs.fontDelta) + 'px');
+  document.documentElement.style.setProperty('--opt-size', (16 + prefs.fontDelta) + 'px');
+}
+
+function toggleTheme() {
+  prefs.light = !prefs.light;
+  applyPrefs();
+  savePrefs();
+}
+
+function changeFont(delta) {
+  prefs.fontDelta = Math.max(-4, Math.min(6, prefs.fontDelta + delta));
+  applyPrefs();
+  savePrefs();
+}
+
+// ================= Helpers =================
+function shuffleArr(arr) {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+function formatTime(sec) {
+  const s = Math.max(0, Math.floor(sec));
+  const m = Math.floor(s / 60);
+  const r = s % 60;
+  return String(m).padStart(2, '0') + ':' + String(r).padStart(2, '0');
+}
+
+function showScreen(name) {
+  startScreen.classList.toggle('hidden', name !== 'start');
+  quizScreen.classList.toggle('hidden', name !== 'quiz');
+  resultScreen.classList.toggle('hidden', name !== 'result');
+  window.scrollTo(0, 0);
+}
+
+// ================= Session Management =================
+function saveSession() {
+  if (!session) return;
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(session)); } catch (e) {}
+}
+
+function clearSavedSession() {
+  try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
+}
+
+function checkSavedSession() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) {
+      btnResumeSaved.classList.add('hidden');
+      return;
     }
-
-    function buildSmartPdfUrl(query) {
-      return `https://www.google.com/search?q=${encodeURIComponent(`${query} filetype:pdf`)}`;
+    const saved = JSON.parse(raw);
+    if (saved && Array.isArray(saved.items) && saved.items.length > 0 && !saved.finished) {
+      const answeredCount = Object.keys(saved.answers || {}).length;
+      const lbl = saved.label || 'الاختبار السابق';
+      btnResumeSaved.textContent = `▶ استكمال: ${lbl} (${answeredCount} / ${saved.items.length})`;
+      btnResumeSaved.classList.remove('hidden');
+    } else {
+      btnResumeSaved.classList.add('hidden');
     }
+  } catch (e) {
+    btnResumeSaved.classList.add('hidden');
+  }
+}
 
-    function buildWbUrl(wb) {
-      if (wb && wb.code) {
-        return {
-          url: `https://data.albankaldawli.org/indicator/${wb.code}?locations=IQ`,
-          label: "🌍 البنك الدولي (مباشر) ↗",
-          cls: "btn-wb-direct"
-        };
+function buildQuizItems(sourceQuestions, shuffleQ, shuffleO) {
+  let list = sourceQuestions.map(q => ({
+    id: q.id,
+    lec: q.lec,
+    topic: q.topic,
+    q: q.q,
+    opts: q.opts.slice(),
+    ans: q.ans,
+    exp: q.exp,
+    ref: q.ref
+  }));
+  if (shuffleQ) list = shuffleArr(list);
+  if (shuffleO) {
+    list = list.map(item => {
+      const indexed = item.opts.map((txt, idx) => ({ txt, isCorrect: idx === item.ans }));
+      const lastTxt = indexed[3].txt;
+      const keepLast = /كل ما سبق|كل ما ذكر/.test(lastTxt);
+      let shuffled;
+      if (keepLast) {
+        const firstThree = shuffleArr(indexed.slice(0, 3));
+        shuffled = firstThree.concat([indexed[3]]);
+      } else {
+        shuffled = shuffleArr(indexed);
       }
-      const q = (wb && wb.q) ? wb.q : "Iraq economic data";
       return {
-        url: `https://www.google.com/search?q=${encodeURIComponent(`site:worldbank.org OR site:albankaldawli.org ${q}`)}`,
-        label: "🌍 بحث البنك الدولي (محلي أدق)",
-        cls: "btn-wb-search"
+        ...item,
+        opts: shuffled.map(x => x.txt),
+        ans: shuffled.findIndex(x => x.isCorrect)
       };
+    });
+  }
+  return list;
+}
+
+function startByLecture(lecKey) {
+  const src = lecKey === 'all'
+    ? MASTER_QUESTIONS
+    : MASTER_QUESTIONS.filter(q => String(q.lec) === String(lecKey));
+  startNewQuiz(src, LEC_LABELS[String(lecKey)] || LEC_LABELS.all, String(lecKey));
+}
+
+function startNewQuiz(customSource, customLabel, lecKey = 'all') {
+  stopTimer();
+  const src = customSource || MASTER_QUESTIONS;
+  const items = buildQuizItems(src, config.shuffleQ, config.shuffleO);
+  session = {
+    lecKey: lecKey,
+    label: customLabel || LEC_LABELS.all,
+    mode: config.mode,
+    timerMode: config.timer,
+    items,
+    idx: 0,
+    answers: {},
+    flagged: {},
+    elapsedSec: 0,
+    finished: false
+  };
+  saveSession();
+  showScreen('quiz');
+  startTimer();
+  renderQuestion();
+}
+
+function resumeSavedQuiz() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) return;
+    session = JSON.parse(raw);
+    showScreen('quiz');
+    startTimer();
+    renderQuestion();
+  } catch (e) {
+    startByLecture('all');
+  }
+}
+
+// ================= Timer =================
+function stopTimer() {
+  if (timerInterval) {
+    clearInterval(timerInterval);
+    timerInterval = null;
+  }
+}
+
+function startTimer() {
+  stopTimer();
+  if (!session || session.timerMode === 'none') {
+    lblTimer.classList.add('hidden');
+    return;
+  }
+  lblTimer.classList.remove('hidden');
+  updateTimerDisplay();
+  timerInterval = setInterval(() => {
+    if (!session || session.finished) {
+      stopTimer();
+      return;
     }
-
-    function renderVar(roleType, v) {
-      const siteUrl = buildSiteSearchUrl(v.src.searchDomain, v.siteQ);
-      const smartUrl = buildSmartPdfUrl(v.smartQ);
-      const wbLink = buildWbUrl(v.wb);
-      const aliasClass = v.diff ? "alias-diff" : "alias-same";
-      const aliasPrefix = v.diff
-        ? "⚠️ <strong>بالملف الرسمي ابحث عنه باسم:</strong> "
-        : "📌 <strong>داخل الجدول اختر:</strong> ";
-
-      const roleBadge = roleType === "X"
-        ? `<span class="role-badge role-x">مستقل X</span>`
-        : `<span class="role-badge role-y">تابع Y</span>`;
-
-      const wbHintHtml = (v.wb && v.wb.note)
-        ? `<div class="wb-hint">🌍 <strong>البنك الدولي:</strong> ${v.wb.note}</div>`
-        : "";
-
-      return `
-        <div class="var-box">
-          <div class="var-header">
-            <div class="var-title-wrap">
-              ${roleBadge}
-              <span class="var-name">${v.name}</span>
-            </div>
-            <span class="src-tag ${v.src.cls}">${v.src.name}</span>
-          </div>
-          <div class="var-path">${v.path}</div>
-          <div class="alias-box ${aliasClass}">${aliasPrefix}${v.alias}</div>
-          ${wbHintHtml}
-          <div class="btn-row">
-            <a class="btn btn-direct" href="${v.src.url}" target="_blank" rel="noopener">الموقع العراقي ↗</a>
-            <a class="btn btn-site" href="${siteUrl}" target="_blank" rel="noopener">داخل الموقع 🔎</a>
-            <a class="btn btn-smart" href="${smartUrl}" target="_blank" rel="noopener">بحث PDF رسمي 📄</a>
-            <a class="btn ${wbLink.cls}" href="${wbLink.url}" target="_blank" rel="noopener">${wbLink.label}</a>
-          </div>
-        </div>
-      `;
+    session.elapsedSec += 1;
+    updateTimerDisplay();
+    if (session.elapsedSec % 5 === 0) saveSession();
+    if (session.timerMode === '60' && session.elapsedSec >= 3600) {
+      finishQuiz();
     }
+  }, 1000);
+}
 
-    function render() {
-      const term = searchInput.value.trim().toLowerCase();
-      const filtered = reports.filter(r => {
-        let matchFilter = true;
-        if (currentFilter === "diff") {
-          matchFilter = r.x.diff || r.y.diff;
-        } else if (currentFilter === "wb") {
-          matchFilter = Boolean((r.x.wb && r.x.wb.code) || (r.y.wb && r.y.wb.code));
-        } else if (currentFilter !== "all") {
-          matchFilter = r.x.src.key === currentFilter || r.y.src.key === currentFilter;
+function updateTimerDisplay() {
+  if (!session) return;
+  if (session.timerMode === '60') {
+    const rem = Math.max(0, 3600 - session.elapsedSec);
+    lblTimer.textContent = '⏱ ' + formatTime(rem);
+  } else {
+    lblTimer.textContent = '⏱ ' + formatTime(session.elapsedSec);
+  }
+}
+
+// ================= Render Question =================
+function getScoreStats() {
+  let ok = 0, bad = 0, answered = 0;
+  session.items.forEach((item, i) => {
+    if (session.answers[i] !== undefined) {
+      answered++;
+      if (session.answers[i] === item.ans) ok++;
+      else bad++;
+    }
+  });
+  return { ok, bad, answered, total: session.items.length };
+}
+
+function renderQuestion() {
+  const total = session.items.length;
+  const idx = session.idx;
+  const item = session.items[idx];
+  const userAns = session.answers[idx];
+  const isAnswered = userAns !== undefined;
+  const isFlagged = !!session.flagged[idx];
+  const stats = getScoreStats();
+
+  lblCounter.textContent = `${idx + 1} / ${total}`;
+  const pct = (stats.answered / total) * 100;
+  progressFill.style.width = pct + '%';
+
+  if (session.mode === 'instant') {
+    liveScoreChips.classList.remove('hidden');
+    lblOk.textContent = `✓ ${stats.ok}`;
+    lblBad.textContent = `✗ ${stats.bad}`;
+  } else {
+    liveScoreChips.classList.add('hidden');
+  }
+
+  qTopic.textContent = `${item.topic}`;
+  btnFlag.classList.toggle('flagged', isFlagged);
+  btnFlag.textContent = isFlagged ? '★ محفوظ' : '☆ حفظ';
+
+  hintBox.classList.add('hidden');
+  hintBox.textContent = `📍 موضع المعلومة في الملزمة: ${item.ref}`;
+
+  qText.innerHTML = `${idx + 1}. ${item.q}`;
+
+  optionsList.innerHTML = '';
+  item.opts.forEach((optHtml, oIdx) => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'opt-btn';
+
+    let statusIcon = '';
+    if (isAnswered) {
+      if (session.mode === 'instant') {
+        btn.disabled = true;
+        if (oIdx === item.ans) {
+          btn.classList.add('correct');
+          statusIcon = '✓';
+        } else if (oIdx === userAns) {
+          btn.classList.add('wrong');
+          statusIcon = '✗';
         }
-
-        const haystack = [
-          r.id, r.students, r.title,
-          r.x.name, r.x.alias, r.x.src.name,
-          r.y.name, r.y.alias, r.y.src.name
-        ].join(" ").toLowerCase();
-
-        const matchSearch = !term || haystack.includes(term);
-        return matchFilter && matchSearch;
-      });
-
-      resultCount.textContent = `عرض ${filtered.length} من ${reports.length} تقرير`;
-
-      if (!filtered.length) {
-        grid.innerHTML = `<div class="empty">لا توجد نتائج مطابقة للبحث.</div>`;
-        return;
+      } else {
+        if (oIdx === userAns) {
+          btn.classList.add('selected');
+        }
       }
-
-      grid.innerHTML = filtered.map(r => `
-        <article class="card">
-          <div class="card-top">
-            <span class="num-badge">تقرير #${r.id}</span>
-            <span class="students">${r.students}</span>
-          </div>
-          <h2 class="title">${r.title}</h2>
-          ${renderVar("X", r.x)}
-          ${renderVar("Y", r.y)}
-        </article>
-      `).join("");
     }
 
-    searchInput.addEventListener("input", render);
+    btn.innerHTML = `
+      <span class="opt-letter">${LETTERS[oIdx]}</span>
+      <span class="opt-body">${optHtml}</span>
+      <span class="opt-status">${statusIcon}</span>
+    `;
 
-    filterButtons.forEach(btn => {
-      btn.addEventListener("click", () => {
-        filterButtons.forEach(b => b.classList.remove("active"));
-        btn.classList.add("active");
-        currentFilter = btn.dataset.filter;
-        render();
-      });
+    btn.addEventListener('click', () => handleSelectOption(oIdx));
+    optionsList.appendChild(btn);
+  });
+
+  if (session.mode === 'instant' && isAnswered) {
+    const correct = userAns === item.ans;
+    expBox.classList.remove('hidden', 'is-correct', 'is-wrong');
+    expBox.classList.add(correct ? 'is-correct' : 'is-wrong');
+    expTitle.textContent = correct
+      ? '✓ إجابة صحيحة!'
+      : `✗ إجابة خاطئة — الصحيح هو (${LETTERS[item.ans]})`;
+    expText.textContent = item.exp;
+    expRef.textContent = `📖 المصدر: ${item.ref}`;
+  } else {
+    expBox.classList.add('hidden');
+  }
+
+  btnPrev.disabled = idx === 0;
+  if (idx === total - 1) {
+    btnNext.textContent = 'إنهاء وعرض النتيجة ✓';
+    btnNext.classList.remove('primary');
+    btnNext.classList.add('finish');
+  } else {
+    btnNext.textContent = 'التالي ←';
+    btnNext.classList.add('primary');
+    btnNext.classList.remove('finish');
+  }
+}
+
+function handleSelectOption(oIdx) {
+  const idx = session.idx;
+  if (session.mode === 'instant' && session.answers[idx] !== undefined) return;
+  session.answers[idx] = oIdx;
+  saveSession();
+  renderQuestion();
+}
+
+function goPrev() {
+  if (!session || session.idx <= 0) return;
+  session.idx--;
+  saveSession();
+  renderQuestion();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function goNext() {
+  if (!session) return;
+  if (session.idx < session.items.length - 1) {
+    session.idx++;
+    saveSession();
+    renderQuestion();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  } else {
+    finishQuiz();
+  }
+}
+
+// ================= Question Map Modal =================
+function openMapModal() {
+  const stats = getScoreStats();
+  mapModalTitle.textContent = `خريطة الأسئلة (أجبت ${stats.answered} من ${stats.total})`;
+  mapGrid.innerHTML = '';
+
+  session.items.forEach((item, i) => {
+    const cell = document.createElement('button');
+    cell.type = 'button';
+    cell.className = 'map-cell';
+    cell.textContent = String(i + 1);
+
+    if (i === session.idx) cell.classList.add('current');
+    if (session.flagged[i]) cell.classList.add('flagged');
+
+    const ans = session.answers[i];
+    if (ans !== undefined) {
+      if (session.mode === 'instant') {
+        cell.classList.add(ans === item.ans ? 'ok' : 'bad');
+      } else {
+        cell.classList.add('answered');
+      }
+    }
+
+    cell.addEventListener('click', () => {
+      session.idx = i;
+      saveSession();
+      closeMapModal();
+      renderQuestion();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     });
 
-    render();
-  </script>
+    mapGrid.appendChild(cell);
+  });
+
+  mapModal.classList.remove('hidden');
+}
+
+function closeMapModal() {
+  mapModal.classList.add('hidden');
+}
+
+// ================= Results & Review =================
+function getGrade(pct) {
+  if (pct >= 90) return { text: 'امتياز', color: 'var(--green)' };
+  if (pct >= 80) return { text: 'جيد جداً', color: 'var(--green)' };
+  if (pct >= 70) return { text: 'جيد', color: 'var(--primary)' };
+  if (pct >= 60) return { text: 'متوسط', color: 'var(--amber)' };
+  if (pct >= 50) return { text: 'مقبول', color: 'var(--amber)' };
+  return { text: 'يحتاج مراجعة', color: 'var(--red)' };
+}
+
+function finishQuiz() {
+  stopTimer();
+  closeMapModal();
+  session.finished = true;
+  clearSavedSession();
+
+  const total = session.items.length;
+  let correct = 0, wrong = 0, unanswered = 0;
+  const wrongItems = [];
+  const flaggedItems = [];
+
+  session.items.forEach((item, i) => {
+    const u = session.answers[i];
+    if (session.flagged[i]) flaggedItems.push(item);
+    if (u === undefined) {
+      unanswered++;
+      wrongItems.push(item);
+    } else if (u === item.ans) {
+      correct++;
+    } else {
+      wrong++;
+      wrongItems.push(item);
+    }
+  });
+
+  const pct = Math.round((correct / total) * 100);
+  const outOf10 = ((correct / total) * 10).toFixed(1);
+  const grade = getGrade(pct);
+
+  document.getElementById('resTitle').textContent = `نتيجة: ${session.label}`;
+  document.getElementById('resPct').textContent = pct + '%';
+  document.getElementById('resGrade').textContent = grade.text;
+  document.getElementById('scoreRing').style.borderColor = grade.color;
+  document.getElementById('resSummary').textContent =
+    `أجبت بشكل صحيح على ${correct} من أصل ${total} سؤالاً` +
+    (unanswered > 0 ? ` (مع ${unanswered} بدون إجابة)` : '');
+
+  document.getElementById('statCorrect').textContent = String(correct);
+  document.getElementById('statWrong').textContent = String(wrong + unanswered);
+  document.getElementById('statOutOf10').textContent = `${outOf10} / 10`;
+  document.getElementById('statTime').textContent =
+    session.timerMode === 'none' ? 'مفتوح' : formatTime(session.elapsedSec);
+
+  const btnRetryWrong = document.getElementById('btnRetryWrong');
+  if (wrongItems.length > 0) {
+    btnRetryWrong.textContent = `🔁 إعادة الأخطاء والغير مجابة فقط (${wrongItems.length})`;
+    btnRetryWrong.classList.remove('hidden');
+    btnRetryWrong.onclick = () => startNewQuiz(wrongItems, 'إعادة الأخطاء فقط', session.lecKey);
+  } else {
+    btnRetryWrong.classList.add('hidden');
+  }
+
+  const btnRetryFlagged = document.getElementById('btnRetryFlagged');
+  if (flaggedItems.length > 0) {
+    btnRetryFlagged.textContent = `⭐ اختبار المحفوظة (${flaggedItems.length})`;
+    btnRetryFlagged.classList.remove('hidden');
+    btnRetryFlagged.onclick = () => startNewQuiz(flaggedItems, 'الأسئلة المحفوظة', session.lecKey);
+  } else {
+    btnRetryFlagged.classList.add('hidden');
+  }
+
+  currentReviewFilter = wrongItems.length > 0 ? 'wrong' : 'all';
+  updateFilterButtons();
+  renderReviewList();
+  showScreen('result');
+}
+
+function updateFilterButtons() {
+  document.querySelectorAll('#reviewFilters .filter-chip').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.filter === currentReviewFilter);
+  });
+}
+
+function renderReviewList() {
+  const container = document.getElementById('reviewList');
+  container.innerHTML = '';
+  let count = 0;
+
+  session.items.forEach((item, i) => {
+    const u = session.answers[i];
+    const isCorrect = u === item.ans;
+    const isFlagged = !!session.flagged[i];
+
+    if (currentReviewFilter === 'correct' && !isCorrect) return;
+    if (currentReviewFilter === 'wrong' && isCorrect) return;
+    if (currentReviewFilter === 'flagged' && !isFlagged) return;
+
+    count++;
+    const div = document.createElement('div');
+    div.className = 'rev-item';
+
+    const userAnsText = u !== undefined
+      ? `${LETTERS[u]}. ${item.opts[u]}`
+      : 'لم تتم الإجابة';
+    const rightAnsText = `${LETTERS[item.ans]}. ${item.opts[item.ans]}`;
+
+    div.innerHTML = `
+      <div class="rev-q">${i + 1}. ${item.q} ${isFlagged ? '⭐' : ''}</div>
+      <div class="rev-line">إجابتك: <span class="${isCorrect ? 'rev-ok' : 'rev-bad'}">${userAnsText}</span></div>
+      ${!isCorrect ? `<div class="rev-line">الإجابة الصحيحة: <span class="rev-ok">${rightAnsText}</span></div>` : ''}
+      <div class="rev-exp"><strong>الشرح:</strong> ${item.exp} — <span>(${item.ref})</span></div>
+    `;
+    container.appendChild(div);
+  });
+
+  if (count === 0) {
+    container.innerHTML = `<div class="rev-item" style="text-align:center; color:var(--text-muted);">لا توجد أسئلة ضمن هذا التصنيف.</div>`;
+  }
+}
+
+// ================= Event Bindings =================
+document.querySelectorAll('[data-start-lec]').forEach(btn => {
+  btn.addEventListener('click', () => startByLecture(btn.dataset.startLec));
+});
+
+btnStartAll.addEventListener('click', () => startByLecture('all'));
+btnResumeSaved.addEventListener('click', () => resumeSavedQuiz());
+
+btnToggleOpts.addEventListener('click', () => {
+  const hidden = quickOptsPanel.classList.toggle('hidden');
+  optsArrow.textContent = hidden ? '▾' : '▴';
+});
+
+document.querySelectorAll('#modeGroup .seg-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('#modeGroup .seg-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    config.mode = btn.dataset.mode;
+  });
+});
+
+document.querySelectorAll('#timerGroup .seg-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('#timerGroup .seg-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    config.timer = btn.dataset.timer;
+  });
+});
+
+chkShuffleQ.addEventListener('change', () => { config.shuffleQ = chkShuffleQ.checked; });
+chkShuffleO.addEventListener('change', () => { config.shuffleO = chkShuffleO.checked; });
+
+document.getElementById('btnStartTheme').addEventListener('click', toggleTheme);
+document.getElementById('btnQuizTheme').addEventListener('click', toggleTheme);
+document.getElementById('btnFontMinus').addEventListener('click', () => changeFont(-1.5));
+document.getElementById('btnFontPlus').addEventListener('click', () => changeFont(1.5));
+
+document.getElementById('btnHome').addEventListener('click', () => {
+  stopTimer();
+  saveSession();
+  checkSavedSession();
+  showScreen('start');
+});
+
+btnHint.addEventListener('click', () => {
+  hintBox.classList.toggle('hidden');
+});
+
+btnFlag.addEventListener('click', () => {
+  if (!session) return;
+  session.flagged[session.idx] = !session.flagged[session.idx];
+  saveSession();
+  renderQuestion();
+});
+
+btnPrev.addEventListener('click', goPrev);
+btnNext.addEventListener('click', goNext);
+
+document.getElementById('btnOpenMapTop').addEventListener('click', openMapModal);
+document.getElementById('btnOpenMapBot').addEventListener('click', openMapModal);
+document.getElementById('btnCloseMap').addEventListener('click', closeMapModal);
+document.getElementById('btnCloseMap2').addEventListener('click', closeMapModal);
+document.getElementById('btnFinishEarly').addEventListener('click', finishQuiz);
+
+mapModal.addEventListener('click', (e) => {
+  if (e.target === mapModal) closeMapModal();
+});
+
+document.getElementById('btnNewQuiz').addEventListener('click', () => {
+  startByLecture(session && session.lecKey ? session.lecKey : 'all');
+});
+
+document.getElementById('btnBackHomeFromRes').addEventListener('click', () => {
+  checkSavedSession();
+  showScreen('start');
+});
+
+document.querySelectorAll('#reviewFilters .filter-chip').forEach(btn => {
+  btn.addEventListener('click', () => {
+    currentReviewFilter = btn.dataset.filter;
+    updateFilterButtons();
+    renderReviewList();
+  });
+});
+
+// Keyboard shortcuts
+document.addEventListener('keydown', (e) => {
+  if (quizScreen.classList.contains('hidden') || !mapModal.classList.contains('hidden')) return;
+  if (e.key === 'ArrowLeft') goNext();
+  else if (e.key === 'ArrowRight') goPrev();
+  else if (['1', '2', '3', '4'].includes(e.key)) handleSelectOption(Number(e.key) - 1);
+});
+
+// Touch Swipe for mobile navigation
+let touchStartX = 0, touchStartY = 0;
+document.getElementById('questionCard').addEventListener('touchstart', (e) => {
+  touchStartX = e.changedTouches[0].clientX;
+  touchStartY = e.changedTouches[0].clientY;
+}, { passive: true });
+
+document.getElementById('questionCard').addEventListener('touchend', (e) => {
+  const dx = e.changedTouches[0].clientX - touchStartX;
+  const dy = e.changedTouches[0].clientY - touchStartY;
+  if (Math.abs(dx) > 65 && Math.abs(dx) > Math.abs(dy) * 1.6) {
+    if (dx < 0) goPrev();
+    else goNext();
+  }
+}, { passive: true });
+
+// Init
+loadPrefs();
+checkSavedSession();
+</script>
 </body>
 </html>
+Creating an Arabic multiple-choice quiz file
